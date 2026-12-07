@@ -1,0 +1,13 @@
+{
+    "client_id":  "{{GOOGLE_OAUTH_CLIENT_ID_FROM_GCP_PROJECT_NTK_NOTE}}",
+    "client_secret":  "{{GOOGLE_OAUTH_CLIENT_SECRET_FROM_GCP_PROJECT_NTK_NOTE}}",
+    "redirect_uri":  "http://127.0.0.1",
+    "scopes":  [
+                   "https://www.googleapis.com/auth/colaboratory",
+                   "openid",
+                   "email"
+               ],
+    "access_token":  "",
+    "refresh_token":  "",
+    "expires_at":  0
+}

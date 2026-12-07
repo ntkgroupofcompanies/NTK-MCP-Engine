@@ -1,0 +1,202 @@
+{
+  "project_name": "dec2026_nigeria_politics_street_drama",
+  "mode": "radio_drama",
+  "title": "Lagos Junction Voices: 2027 Politics, Coalition Wahala & Cost of Living (Dec 2026)",
+  "language_notes": "Blended VoxCPM2 (48 kHz Voice Clone) + OmniVoice (Nigerian/Pidgin Voice Clone) cast using real Nigerian speaker references from Talking head female/male & NEPA drama, with balanced views FOR and AGAINST Tinubu, Peter Obi, and Atiku Abubakar based on late-2026 news events.",
+  "music": {
+    "engine": "ace_step",
+    "caption": "Modern Nigerian news-talk Afrobeats groove, warm Rhodes electric piano, light talking drum pulse, subtle muted highlife guitar, steady broadcast rhythm, 100 BPM",
+    "lyrics": "[Instrumental]",
+    "instrumental": true,
+    "duration_sec": 35.0,
+    "path": "music/street_pulse_bed.wav",
+    "base_gain_db": -16.5,
+    "intro_sec": 3.5,
+    "fade_out_sec": 3.0
+  },
+  "ambience": [
+    {
+      "id": "lagos_street_ambience",
+      "engine": "mmaudio",
+      "prompt": "Busy Lagos Nigeria street market junction, yellow danfo buses idling in the background, distant car horns, casual market crowd chatter outdoors",
+      "path": "sfx/amb_lagos_street.wav",
+      "duration_sec": 8.0,
+      "loop": true,
+      "gain_db": -18.0,
+      "start_sec": 0.0,
+      "end_sec": -4.0
+    },
+    {
+      "id": "studio_outro_ambience",
+      "engine": "mmaudio",
+      "prompt": "Quiet cozy indoor radio broadcast booth room tone, subtle air conditioning hum, calm silence",
+      "path": "sfx/amb_studio_room.wav",
+      "duration_sec": 6.0,
+      "loop": false,
+      "gain_db": -22.5,
+      "start_sec": -5.0,
+      "end_sec": null
+    }
+  ],
+  "sfx": [
+    {
+      "id": "news_sting_open",
+      "engine": "mmaudio",
+      "prompt": "Crisp modern radio news broadcast chime sting, clean percussion hit, warm electronic chord",
+      "path": "sfx/sfx_news_sting.wav",
+      "duration_sec": 3.0,
+      "gain_db": -7.0,
+      "anchor": "start",
+      "offset_sec": 0.2
+    },
+    {
+      "id": "footsteps_mic",
+      "engine": "mmaudio",
+      "prompt": "Brisk footsteps walking on asphalt pavement approaching a crowd with soft handheld microphone handling rustle",
+      "path": "sfx/sfx_footsteps_mic.wav",
+      "duration_sec": 3.5,
+      "gain_db": -8.5,
+      "anchor": "before_line:line_02_tunde_tinubu_for",
+      "offset_sec": -1.2
+    },
+    {
+      "id": "danfo_horn_pass",
+      "engine": "mmaudio",
+      "prompt": "Nigerian commercial bus engine revving past on a street followed by two short friendly car horn beeps",
+      "path": "sfx/sfx_danfo_horn.wav",
+      "duration_sec": 3.5,
+      "gain_db": -9.5,
+      "anchor": "before_line:line_04_chidi_obi_for",
+      "offset_sec": -1.0
+    },
+    {
+      "id": "street_reaction_murmur",
+      "engine": "mmaudio",
+      "prompt": "Small crowd of Nigerian pedestrians reacting with lively conversational murmurs and agreement outdoors",
+      "path": "sfx/sfx_crowd_murmur.wav",
+      "duration_sec": 3.5,
+      "gain_db": -11.5,
+      "anchor": "before_line:line_06_aisha_atiku_for",
+      "offset_sec": -0.9
+    },
+    {
+      "id": "car_door_studio_close",
+      "engine": "mmaudio",
+      "prompt": "Car door closing softly followed by quiet footsteps into a studio and gentle wooden broadcast booth door shutting",
+      "path": "sfx/sfx_door_close.wav",
+      "duration_sec": 3.5,
+      "gain_db": -7.5,
+      "anchor": "before_line:line_08_host_outro",
+      "offset_sec": -1.8
+    }
+  ],
+  "speakers": {
+    "amaka_host": {
+      "display_name": "Amaka (Street Reporter)",
+      "engine": "voxcpm2",
+      "ref_wav": "refs/ref_amaka_24k.wav",
+      "ref_text": "Even with Holy Land pilgrimage prayers and big campaign talk around us, make sure say peace, character, and real accountability no take back seat.",
+      "visual_profile": "Young Nigerian woman late 20s in crisp casual blazer holding a handheld broadcast microphone at a bustling Lagos junction"
+    },
+    "tunde_tinubu_for": {
+      "display_name": "Chief Tunde (Tinubu Supporter)",
+      "engine": "voxcpm2",
+      "ref_wav": "refs/ref_tunde_24k.wav",
+      "ref_text": "At the same time, pilgrims dey move on Holy Land pilgrimage, while Catholic knights and leaders dey warn say make nobody turn religion or tribe into political weapon.",
+      "visual_profile": "Middle-aged Nigerian businessman in patterned senator shirt standing outside an electronics shop"
+    },
+    "ngozi_tinubu_against": {
+      "display_name": "Mama Ngozi (Market Trader - Tinubu Critic)",
+      "engine": "omnivoice",
+      "ref_wav": "refs/ref_ngozi_24k.wav",
+      "ref_text": "Calm down ke? You wan make I calm down when my last bill na fifteen thousand naira, and this new one na seventy-five thousand? Abeg, I want see manager now now!",
+      "visual_profile": "Nigerian market woman in colorful ankara headwrap standing near bustling market stalls"
+    },
+    "chidi_obi_for": {
+      "display_name": "Chidi (Tech Entrepreneur - Obi Supporter)",
+      "engine": "omnivoice",
+      "ref_wav": "refs/ref_chidi_24k.wav",
+      "ref_text": "Oga sir, people dey gather for front already oh, dem no look happy at all. Make I go open gate, or make we wait small?",
+      "visual_profile": "Young Nigerian tech founder in smart-casual polo shirt near an office junction"
+    },
+    "musa_obi_against": {
+      "display_name": "Baba Musa (Senior Commuter - Obi Critic)",
+      "engine": "voxcpm2",
+      "ref_wav": "refs/ref_musa_24k.wav",
+      "ref_text": "When I was young, NEPA was more reliable. Now in my old age, you want to take all my pension for darkness? Tufiakwa!",
+      "visual_profile": "Older Nigerian gentleman in glasses and kaftan waiting beside the bus stop"
+    },
+    "aisha_atiku_for": {
+      "display_name": "Hajiya Aisha (Businesswoman - Atiku Supporter)",
+      "engine": "voxcpm2",
+      "ref_wav": "refs/ref_aisha_24k.wav",
+      "ref_text": "This is absolutely unacceptable. I run three small businesses that depend on your electricity.",
+      "visual_profile": "Confident Nigerian woman in smart hijab and tailored jacket along a busy commercial avenue"
+    },
+    "emeka_atiku_against": {
+      "display_name": "Emeka (Dispatch Rider - Atiku Skeptic)",
+      "engine": "omnivoice",
+      "ref_wav": "refs/ref_emeka_24k.wav",
+      "ref_text": "Don't give me that government talk. You people sit in air-conditioned offices while we suffer. Where is justice?",
+      "visual_profile": "Young Nigerian delivery rider holding his helmet beside a motorbike in Lagos traffic"
+    }
+  },
+  "lines": [
+    {
+      "id": "line_01_host_intro",
+      "speaker": "amaka_host",
+      "pause_after_sec": 0.65,
+      "scene_setting": "Busy Ojuelegba junction in Lagos at afternoon golden hour, danfo buses passing behind Amaka",
+      "text": "Good afternoon Nigeria, and welcome to Street Pulse! Here at Ojuelegba junction in Lagos, 2027 politics is on everybody's lips this December. Opposition leaders just met in Abuja without naming one flagbearer, INEC and Peter Obi clashed over election trust, and Nigerians are bracing for January's new VAT rules. Let's hear straight from the street, both for and against Tinubu, Obi, and Atiku!"
+    },
+    {
+      "id": "line_02_tunde_tinubu_for",
+      "speaker": "tunde_tinubu_for",
+      "pause_after_sec": 0.45,
+      "scene_setting": "Chief Tunde standing beside his electronics stall on Lagos street, traffic behind",
+      "text": "Look, my sister, President Tinubu took hard medicine nobody else had the courage to touch. With local refining scaling up and government rolling out targeted VAT exemptions on essentials by January 2027, stability takes patience. Meanwhile, look at the Abuja opposition summit, Atiku and Obi still cannot agree on one consensus candidate!"
+    },
+    {
+      "id": "line_03_ngozi_tinubu_against",
+      "speaker": "ngozi_tinubu_against",
+      "pause_after_sec": 0.55,
+      "scene_setting": "Mama Ngozi gesturing from her crowded Lagos market stall right next door",
+      "text": "Ah ah, Chief Tunde, patience no dey buy food for children! Since petrol subsidy went in 2023, transport and market prices climbed sky high every week. States still dey argue with NNPC over delayed dividends while traders borrow just to restock. Promising tax relief in January sounds nice on paper, but ordinary people need real relief today!"
+    },
+    {
+      "id": "line_04_chidi_obi_for",
+      "speaker": "chidi_obi_for",
+      "pause_after_sec": 0.45,
+      "scene_setting": "Chidi speaking energetically near the curb as a danfo bus honks past",
+      "text": "That is why many youths still dey back Peter Obi! Forget big rallies, Obi keeps hammering production, accountability, and clean institutions. Even when he challenged INEC over past election failures, he focused on transparent mock accreditation so fake results cannot decide 2027 before citizens even vote."
+    },
+    {
+      "id": "line_05_musa_obi_against",
+      "speaker": "musa_obi_against",
+      "pause_after_sec": 0.55,
+      "scene_setting": "Baba Musa leaning in calmly beside the bus stop shade",
+      "text": "Wait small, young man. Calling INEC a 'master rigger' in public before clarification only weakens trust in the umpire under Professor Joash Amupitan. And let us be honest: if Peter Obi's camp wants to defeat an incumbent, shouting insults will not solve the stalemate inside their own steering committee!"
+    },
+    {
+      "id": "line_06_aisha_atiku_for",
+      "speaker": "aisha_atiku_for",
+      "pause_after_sec": 0.45,
+      "scene_setting": "Hajiya Aisha speaking calmly as small group of pedestrians listens on the sidewalk",
+      "text": "Which is why Atiku Abubakar is pushing this broad coalition summit with Governor Makinde, Jerry Gana, and Aminu Tambuwal. Experience matters when unseating a sitting government. Atiku knows how to build bridges across North and South, and his call for citizens to defend every vote shows real determination."
+    },
+    {
+      "id": "line_07_emeka_atiku_against",
+      "speaker": "emeka_atiku_against",
+      "pause_after_sec": 0.85,
+      "scene_setting": "Emeka holding his helmet by his motorbike beside bustling Lagos traffic",
+      "text": "Madams and sirs, make I talk truth as a rider on these roads! Talk like 'rig and die' scares investors and puts youth in danger, while Wike is right about one thing: if Atiku and Obi won't step down for each other, that coalition go scatter before primaries! Whoever wins 2027, stop using religion or tribe and just fix security, light, and jobs!"
+    },
+    {
+      "id": "line_08_host_outro",
+      "speaker": "amaka_host",
+      "pause_after_sec": 0.8,
+      "scene_setting": "Amaka stepping into quiet studio booth after closing the car door, warm outro music swelling",
+      "text": "You heard Lagos junction raw and unfiltered, sharp arguments for and against Tinubu's reforms, Obi's institutional challenge, and Atiku's coalition push as 2027 approaches. Keep the peace, shine your eyes, and demand accountability. I'm Amaka for NTK Street Pulse, see you next episode!"
+    }
+  ]
+}

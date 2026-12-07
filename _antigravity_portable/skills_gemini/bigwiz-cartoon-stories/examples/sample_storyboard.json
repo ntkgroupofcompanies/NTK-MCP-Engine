@@ -1,0 +1,89 @@
+{
+  "title": "Sample 2.5D Cartoon Storyboard",
+  "channel": "clean_9x16",
+  "format": "9x16",
+  "fps": 24,
+  "voiceover": "audio/voiceover.json",
+  "audio": {
+    "music": "historical_jaunt",
+    "music_file": null,
+    "music_gain_db": -17.0,
+    "sfx_gain_db": -2.0,
+    "duck_music": true
+  },
+  "captions": {
+    "enabled": true,
+    "style": "bigwiz_pop",
+    "y_frac": 0.72,
+    "accent_color": "#FFD400",
+    "highlight_words": ["EMPEROR", "3,000", "RETREAT"]
+  },
+  "branding": {
+    "intro_badge": null,
+    "end_card": null
+  },
+  "characters": {
+    "hero_smug": {
+      "image": "assets/cutouts/hero_smug.png",
+      "face": {"le": [210, 170], "re": [290, 170], "mo": [250, 240], "r": 22, "angle": 0},
+      "eyebrows": true,
+      "is_animal": false
+    }
+  },
+  "dialogue_spans": [
+    {"char": "hero", "start": 2.4, "end": 3.8, "line": "Release the bunnies!"}
+  ],
+  "sfx": [
+    {"t": 0.15, "name": "whoosh", "gain": 0.55},
+    {"t": 2.4, "name": "pop", "gain": 0.60},
+    {"t": 4.2, "name": "pin_drop", "gain": 0.65},
+    {"t": 5.4, "name": "stamp", "gain": 0.75}
+  ],
+  "beats": [
+    {
+      "id": "beat_01_hook",
+      "start": 0.0,
+      "end": 4.0,
+      "bg": "assets/plates/estate_bg.png",
+      "grade": {"sepia": 0.06, "warm": 0.16, "vignette": 0.48, "grain": 0.025},
+      "camera": {"move": "push_in", "start_scale": 1.02, "end_scale": 1.12, "shake": [{"t": 2.4, "dur": 0.22, "amp": 5.0}]},
+      "transition_in": {"type": "cut", "duration": 0.0},
+      "actors": [
+        {
+          "id": "hero",
+          "asset": "hero_smug",
+          "x": 0.52, "y": 0.58, "scale": 0.92,
+          "enter": "hop_in", "enter_dur": 0.34,
+          "idle": true, "shadow": true,
+          "tint": {"warm": 0.15},
+          "mood": "smug",
+          "mood_changes": [{"t": 2.4, "mood": "laugh"}],
+          "comic_fx": [{"type": "sparkles", "t": 0.4, "dur": 1.8, "ox": 0.24, "oy": -0.34, "scale": 1.0}],
+          "speech_bubble": {"text": "Release the bunnies!", "t": 2.4, "dur": 1.4, "ox": 0.0, "oy": -0.44, "tail": "down-left"}
+        }
+      ],
+      "inserts": [
+        {"type": "lower_third", "t": 0.2, "dur": 2.0, "name": "THE EMPEROR", "role": "Totally Confident, 1807"}
+      ]
+    },
+    {
+      "id": "beat_02_map",
+      "start": 4.0,
+      "end": 7.0,
+      "bg": "assets/plates/map_bg.png",
+      "grade": {"sepia": 0.14, "warm": 0.12, "vignette": 0.52, "grain": 0.03},
+      "camera": {"move": "drift", "start_scale": 1.04, "end_scale": 1.08},
+      "transition_in": {"type": "radial_zoom_blur", "duration": 0.20},
+      "actors": [],
+      "inserts": [
+        {
+          "type": "tactical_map",
+          "pins": [{"x": 0.48, "y": 0.50, "label": "HUNTING FIELD", "t": 0.2, "color": "red"}],
+          "routes": [{"points": [[0.22, 0.72], [0.38, 0.58], [0.56, 0.46]], "t": 0.45, "dur": 0.95, "color": "red", "dashed": true}],
+          "stamps": [{"text": "FAILED!", "x": 0.52, "y": 0.48, "t": 1.4, "color": "red", "angle": -14}]
+        },
+        {"type": "stat_card", "t": 0.3, "from": 0, "to": 3000, "label": "HUNGRY RABBITS", "count_dur": 0.9, "x": 0.5, "y": 0.24, "accent": "#FFD400"}
+      ]
+    }
+  ]
+}

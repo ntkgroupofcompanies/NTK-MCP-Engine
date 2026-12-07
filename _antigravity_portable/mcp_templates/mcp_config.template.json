@@ -1,0 +1,42 @@
+{
+    "mcpServers":  {
+                       "browseros-neo":  {
+                                             "serverUrl":  "http://127.0.0.1:9010/mcp"
+                                         },
+                       "playwright":  {
+                                          "command":  "{{NPX_CMD}}",
+                                          "args":  [
+                                                       "-y",
+                                                       "@playwright/mcp@latest",
+                                                       "--browser",
+                                                       "chrome",
+                                                       "--headless",
+                                                       "--isolated"
+                                                   ]
+                                      },
+                       "kaggle":  {
+                                      "serverUrl":  "https://www.kaggle.com/mcp",
+                                      "headers":  {
+                                                      "Authorization":  "{{SET_KAGGLE_AUTHORIZATION}}"
+                                                  }
+                                  },
+                       "huggingface":  {
+                                           "serverUrl":  "https://huggingface.co/mcp?login"
+                                       },
+                       "colab":  {
+                                     "command":  "{{PYTHON_EXE}}",
+                                     "args":  [
+                                                  "{{NTK_MCP_DIR}}\\colab_mcp_bridge.py"
+                                              ],
+                                     "timeoutSeconds":  600
+                                 },
+                       "chrome-devtools":  {
+                                               "command":  "{{NPX_CMD}}",
+                                               "args":  [
+                                                            "-y",
+                                                            "chrome-devtools-mcp@latest",
+                                                            "--autoConnect"
+                                                        ]
+                                           }
+                   }
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "heir_to_hales_billions_trailer",
+  "title": "HEIR TO HALE'S BILLIONS — Official Pocket FM Preview Trailer (Ep 01)",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "shots": [
+    {
+      "id": "shot_01",
+      "name": "Thrown Out in the Rain",
+      "refs": ["ref_ethan_cover.png", "ref_church_rain_funeral.png"],
+      "xfade_after": { "type": "smoothleft", "dur": 0.40 },
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer shot, 35mm anamorphic lens, rich obsidian and warm amber rain reflections. Use @Image1 for Ethan Hale (28, damp tousled dark hair, square jaw with stubble, worn navy canvas warehouse work jacket over unbuttoned black dress shirt) and @Image2 for the rain-soaked Trinity Church Boston granite steps at dusk with black umbrellas and camera flashes behind him. Two security guards' dark gloved hands briefly release Ethan's shoulders as he plants his boots firmly in pouring rain, lifts his intense rain-streaked eyes straight toward the camera with quiet fury, and speaks cleanly in an American Boston accent: \"They threw me out of my own father's funeral in the pouring rain—like I was nothing.\" Realistic rain, sharp lip-sync, natural dramatic speech ONLY, subtle rain ambience, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.50, "They threw me out of my own\nfather's funeral in the rain—"],
+        [3.50, 6.40, "like I was NOTHING."]
+      ]
+    },
+    {
+      "id": "shot_02",
+      "name": "Grant's Cruel Dismissal",
+      "refs": ["ref_grant_cover.png", "ref_church_rain_funeral.png"],
+      "xfade_after": { "type": "smoothright", "dur": 0.40 },
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer shot, 35mm film photography. Use @Image1 for Grant Hale (34, slicked-back dark brown hair, arrogant clean-shaven face, black tailored cashmere overcoat over white shirt and burgundy patterned tie) standing at the top of the rain-swept Boston church steps from @Image2 under a black silk umbrella, camera flashes glowing behind him. Looking down with cold aristocratic contempt, Grant sneers sharply and speaks cleanly in an arrogant American accent: \"You're a South Boston forklift worker, Ethan. Get this trash off Hale property before the will reading!\" Crisp lip-sync, natural dramatic speech ONLY, faint rain sound, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.30, "You're a South Boston\nforklift worker, Ethan."],
+        [3.30, 6.40, "Get this TRASH off Hale property\nbefore the will reading!"]
+      ]
+    },
+    {
+      "id": "shot_03",
+      "name": "Attorney Hannah Arrives",
+      "refs": ["ref_hannah_brooks.png", "ref_church_rain_funeral.png"],
+      "xfade_after": { "type": "fadeblack", "dur": 0.60 },
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer shot, 35mm film photography. Use @Image1 for Hannah Brooks (27, sharp poised American brunette estate attorney in tailored charcoal-slate blazer, holding a crimson wax-sealed cream legal envelope and black umbrella) standing beside a gleaming wet sedan outside the iron gates from @Image2 in dusk Boston rain. With a fierce, knowing glint in her dark eyes, she looks directly toward Ethan and speaks crisply in a confident American accent: \"Get in the car, Ethan. Your brother hasn't read page one—and Julianna is about to have the worst day of her life.\" Sharp lip-sync, natural dramatic speech ONLY, soft rain ambience, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.20, "Get in the car, Ethan.\nHe hasn't read page one—"],
+        [3.20, 6.40, "and Julianna is about to have\nthe WORST day of her life."]
+      ]
+    },
+    {
+      "id": "shot_04",
+      "name": "The Bombshell Will Reading",
+      "refs": ["ref_hannah_brooks.png", "ref_hale_manor_library.png"],
+      "xfade_after": { "type": "smoothleft", "dur": 0.40 },
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer shot, warm golden firelight and mahogany shadows. Use @Image1 for Hannah Brooks standing authoritatively behind the grand mahogany desk inside the Hale Manor walnut library from @Image2 with glowing brass wall sconces and rain streaking down the tall windows behind her. She breaks the crimson wax seal on the thick linen will document, lifts her commanding gaze, and reads aloud clearly in a crisp American legal voice: \"Clause Four: fifty-one percent controlling voting shares of the ten-billion-dollar Hale Empire go to—Ethan Hale.\" Razor-sharp lip-sync, natural dramatic speech ONLY, quiet room tone, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.60, "Clause Four: 51% controlling\nshares of the $10 BILLION empire"],
+        [3.60, 6.40, "go to—ETHAN HALE."]
+      ]
+    },
+    {
+      "id": "shot_05",
+      "name": "Grant's 90-Day Trap",
+      "refs": ["ref_grant_cover.png", "ref_hale_manor_library.png"],
+      "xfade_after": { "type": "dissolve", "dur": 0.40 },
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer shot, dramatic chiaroscuro firelight. Use @Image1 for Grant Hale inside the grand Hale Manor walnut library from @Image2, standing furiously beside the roaring fireplace mantel. He slams a crystal scotch glass down onto the dark marble, steps forward with venomous rage and a cruel smirk, and snarls cleanly in an American accent: \"Ninety days to save a bankrupt plant while living under our roof? You won't survive two weeks, little brother!\" Sharp lip-sync, natural dramatic speech ONLY, subtle glass clink, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.50, "90 days to save a bankrupt plant\nwhile living under our roof?"],
+        [3.50, 6.40, "You won't survive TWO WEEKS,\nlittle brother!"]
+      ]
+    },
+    {
+      "id": "shot_06",
+      "name": "Julianna's $10 Million Bribe",
+      "refs": ["ref_julianna_cover.png", "ref_hale_manor_library.png"],
+      "xfade_after": { "type": "smoothright", "dur": 0.40 },
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer shot, opulent firelit drama. Use @Image1 for Julianna Hale (56, icy regal blonde hair in elegant chignon, triple-strand pearl necklace, black mink fur coat) standing poised beside the polished mahogany desk inside the Hale Manor walnut library from @Image2. With a cold superior smile, she slides a crisp white bank check forward across the desk toward camera and speaks smoothly in a chilling upper-class American accent: \"Ten million dollars, tax-clear, right now. Sign away the Hale name—and keep your dirty boots off my rugs.\" Crisp lip-sync, natural dramatic speech ONLY, quiet room tone, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.20, "TEN MILLION DOLLARS,\ntax-clear, right now."],
+        [3.20, 6.40, "Sign away the Hale name—\nand get out of my house."]
+      ]
+    },
+    {
+      "id": "shot_07",
+      "name": "Ethan Tears the Check",
+      "refs": ["ref_ethan_cover.png", "ref_hale_manor_library.png"],
+      "xfade_after": { "type": "dissolve", "dur": 0.50 },
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer shot, dramatic hero close-up in warm golden firelight. Use @Image1 for Ethan Hale in his damp navy warehouse jacket over black shirt standing tall inside the Hale Manor walnut library from @Image2. Holding the crisp white bank check in both scarred hands, Ethan deliberately tears the paper check cleanly in half with calm, deadly resolve, drops the pieces, locks eyes straight ahead, and speaks cleanly in a deep calm American accent: \"Ten million doesn't buy my father's name. Air out a bedroom upstairs—I'm moving in tonight.\" Crisp paper tear, sharp lip-sync, natural dramatic speech ONLY, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.30, "Ten million doesn't buy\nmy father's name."],
+        [3.30, 6.40, "Air out a bedroom upstairs—\nI'M MOVING IN TONIGHT."]
+      ]
+    },
+    {
+      "id": "shot_08",
+      "name": "Samuel's Murder Cliffhanger",
+      "refs": ["ref_samuel_reed.png", "ref_hale_manor_library.png"],
+      "hold_tail_sec": 3.0,
+      "xfade_after": null,
+      "prompt": "Vertical 9:16 Hollywood thriller cinema trailer finale shot, tense candlelit shadows. Use @Image1 for Samuel Reed (67, dignified silver-haired estate steward in crisp charcoal butler jacket) stepping close in the shadowy oak hallway beside the walnut library from @Image2, warm firelight illuminating half his face. Glancing warily behind him before leaning closer toward camera with urgent, chilling gravity, he speaks softly and clearly in a low American whisper: \"Don't drink anything poured outside your sight tonight, Master Ethan. Your father didn't die of a bad heart.\" Razor-sharp lip-sync, eerie hushed dramatic speech ONLY, STRICTLY NO background music, NO soundtrack, NO text overlays, NO watermarks.",
+      "captions": [
+        [0.40, 3.40, "Don't drink anything poured\noutside your sight tonight..."],
+        [3.40, 6.10, "Your father DIDN'T die\nof a bad heart."]
+      ]
+    }
+  ]
+}

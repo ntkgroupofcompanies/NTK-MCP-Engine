@@ -1,0 +1,46 @@
+{
+  "project_name": "naija_tech_two_host_podcast",
+  "mode": "prompt_to_movie",
+  "width": 480,
+  "height": 832,
+  "fps": 25,
+  "subtitles_srt": "captions/podcast.srt",
+  "music": {
+    "engine": "yue2",
+    "prompt": "Chill lo-fi Afrobeats podcast intro bed, 92 BPM, warm Rhodes chords, soft rimshot groove, instrumental only",
+    "path": "music/podcast_bed.wav",
+    "base_gain_db": -14.0,
+    "fade_out_sec": 2.5
+  },
+  "sfx": [
+    {
+      "path": "sfx/sting.wav",
+      "prompt": "Crisp broadcast podcast chime stinger",
+      "offset_sec": 0.0,
+      "duration": 2.0,
+      "gain_db": -5.0
+    }
+  ],
+  "scenes": [
+    {
+      "id": "host_a_intro",
+      "kind": "video",
+      "video_engine": "longcat_avatar",
+      "visual": "shots/host_a_avatar.mp4",
+      "portrait": "characters/host_a.png",
+      "voice_engine": "higgs_tts3",
+      "voice_text": "How far everybody! Welcome back to the studio. Today we dey break down how creators fit produce full movies at zero API cost!",
+      "voice": "voices/host_a_01.wav"
+    },
+    {
+      "id": "host_b_reply",
+      "kind": "video",
+      "video_engine": "longcat_avatar",
+      "visual": "shots/host_b_avatar.mp4",
+      "portrait": "characters/host_b.png",
+      "voice_engine": "voxcpm2",
+      "voice_text": "And the sweetest part is every voice, portrait, soundtrack, and avatar runs cleanly on your own pipeline.",
+      "voice": "voices/host_b_01.wav"
+    }
+  ]
+}

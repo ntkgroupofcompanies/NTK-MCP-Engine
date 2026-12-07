@@ -1,0 +1,28 @@
+{
+  "slug": "prea_december_50_off",
+  "title": "Zero Views in December — PREA Enterprise 50% Off Promo Ad",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "clips": [
+    { "shot": "shot_01", "path": "03_clips/shot_01.mp4", "duration": 7.0, "crop_border": true },
+    { "shot": "shot_02", "path": "03_clips/shot_02.mp4", "duration": 7.0 },
+    { "shot": "shot_03", "path": "03_clips/shot_03.mp4", "duration": 7.0 },
+    { "shot": "shot_04", "path": "03_clips/shot_04.mp4", "duration": 7.0 },
+    { "shot": "shot_05", "path": "03_clips/shot_05.mp4", "duration": 7.0 },
+    { "shot": "shot_06", "path": "03_clips/shot_06.mp4", "duration": 7.0 },
+    { "shot": "shot_07", "path": "03_clips/shot_07.mp4", "duration": 7.0 },
+    { "shot": "shot_08", "path": "03_clips/shot_08.mp4", "duration": 7.0, "hold_tail_sec": 3.0 }
+  ],
+  "bgm": {
+    "path": "04_audio/music/prea_afrobeats_bed.wav",
+    "start_sec": 14.0,
+    "volume": 0.085
+  },
+  "endcard_overlay": {
+    "path": "05_edit/prea_endcard_overlay.png",
+    "fade_in_sec": 51.0,
+    "fade_dur_sec": 0.6
+  },
+  "captions_srt": "05_edit/captions.srt"
+}

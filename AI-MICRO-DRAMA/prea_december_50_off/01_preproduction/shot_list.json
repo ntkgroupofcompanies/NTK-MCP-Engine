@@ -1,0 +1,100 @@
+{
+  "project_slug": "prea_december_50_off",
+  "title": "Zero Views in December — PREA Enterprise 50% Off Promo Ad",
+  "target_duration_sec": 60,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_engine": "Google Flow / Veo (Chrome 1G MOAY)",
+  "bgm_path": "04_audio/music/prea_afrobeats_bed.wav",
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "duration_sec": 7.5,
+      "location": "loc_tunde_boutique",
+      "characters": ["tunde"],
+      "camera": "Vertical 9:16 handheld medium close-up, subtle push-in, shallow depth of field",
+      "lighting": "Dim cool overcast interior light inside empty modern Lagos boutique",
+      "dialogue_speaker": "tunde",
+      "dialogue_text": "December is here. Best products in Lagos... and my last promo post got twelve views?",
+      "veo_prompt": "Vertical 9:16 cinematic live-action commercial drama. Inside a quiet, empty modern Lagos fashion boutique with neatly racked garments and cool dim overcast lighting, Tunde, a 32-year-old Nigerian male entrepreneur with a clean low-fade haircut, neat short beard, olive-green linen shirt with rolled sleeves, and gold wristwatch, paces slowly while staring down at his smartphone screen in disbelief. Subtle handheld push-in, shallow depth of field, filmic 35mm look. Looking frustrated in natural Nigerian English, Tunde speaks clearly: \"December is here. Best products in Lagos... and my last promo post got twelve views?\" No on-screen text."
+    },
+    {
+      "shot_id": "shot_02",
+      "duration_sec": 7.5,
+      "location": "loc_tunde_boutique",
+      "characters": ["tunde"],
+      "camera": "Vertical 9:16 medium shot pivoting from over-the-shoulder desk view to tight profile",
+      "lighting": "Moody cool twilight shadows with warm distant Lagos street bokeh outside glass window",
+      "dialogue_speaker": "tunde",
+      "dialogue_text": "Nobody sees my brand. If sales don't pick up this week, December is finished.",
+      "veo_prompt": "Vertical 9:16 cinematic live-action drama continuing directly from the previous scene inside the same quiet empty Lagos boutique. Tunde, wearing the exact same olive-green linen shirt with rolled sleeves, leans tiredly on his dark timber desk beside a cheap wobbling phone tripod and rubs his forehead as warm evening street lights blur outside the empty glass storefront. Slow cinematic camera arc. Exhaling stressed in natural Nigerian English, Tunde says: \"Nobody sees my brand. If sales don't pick up this week, December is finished.\" No on-screen text."
+    },
+    {
+      "shot_id": "shot_03",
+      "duration_sec": 7.5,
+      "location": "loc_prea_studio",
+      "characters": ["prea_director"],
+      "camera": "Vertical 9:16 smooth slow dolly push-in, hero medium portrait",
+      "lighting": "Luxury deep royal-navy studio backdrop with warm golden rim light and soft glowing studio bokeh",
+      "dialogue_speaker": "prea_director",
+      "dialogue_text": "Stop letting great businesses stay invisible. Your business deserves to be seen.",
+      "veo_prompt": "Vertical 9:16 luxury live-action commercial cinema. Inside a sleek modern Lagos creative studio with deep royal-navy walls, glowing warm golden studio key lights, and a professional cinema camera on a tripod softly blurred in the background, the PREA Director—a confident 30-year-old Nigerian woman with glossy shoulder-length wavy black hair, bold white-framed cat-eye glasses, tailored royal-blue blazer over matching royal-blue top, gold collar necklace, and silver wristwatch—sits poised at a dark studio desk and looks straight into the lens with executive warmth. Smooth dolly push-in. Speaking warmly and clearly in articulate Nigerian English, she says: \"Stop letting great businesses stay invisible. Your business deserves to be seen.\" No on-screen text."
+    },
+    {
+      "shot_id": "shot_04",
+      "duration_sec": 7.5,
+      "location": "loc_prea_studio",
+      "characters": ["prea_director", "tunde"],
+      "camera": "Vertical 9:16 clean medium two-shot, gentle glide right",
+      "lighting": "Warm inviting golden key light against rich navy studio interior",
+      "dialogue_speaker": "prea_director",
+      "dialogue_text": "Give us one shoot. We handle your branding, website, graphics, and a cinematic promo video.",
+      "veo_prompt": "Vertical 9:16 cinematic live-action commercial drama inside the sleek royal-navy and warm-gold Lagos creative studio. Tunde (32-year-old Nigerian man in olive-green rolled-sleeve linen shirt) enters from screen left carrying a matte-black product box. The PREA Director (30-year-old Nigerian woman in royal-blue blazer, white-framed glasses, wavy black hair, gold collar necklace) rises welcomingly from screen right with a warm smile and gestures toward the studio cinema camera rig and softly lit creative workstation. Speaking with reassuring authority in articulate Nigerian English, she says: \"Give us one shoot. We handle your branding, website, graphics, and a cinematic promo video.\" No on-screen text."
+    },
+    {
+      "shot_id": "shot_05",
+      "duration_sec": 7.5,
+      "location": "loc_prea_studio",
+      "characters": ["tunde", "prea_director"],
+      "camera": "Vertical 9:16 energetic cinematic slider move across studio production set",
+      "lighting": "High-contrast warm golden studio key light, soft lens flare, rich navy depth",
+      "dialogue_speaker": "tunde",
+      "dialogue_text": "Wait—this looks like a movie! And you're doing all of this in one place?",
+      "veo_prompt": "Vertical 9:16 dynamic behind-the-scenes commercial cinema inside the royal-navy and gold Lagos studio. A smooth camera slider captures Tunde in his olive-green linen shirt smiling proudly as he holds up his sleek product box under flattering golden studio lights, while the PREA Director in her royal-blue blazer and white-framed glasses watches a studio preview monitor displaying crisp brand visuals and nods approvingly. Looking amazed and energized in natural Nigerian English, Tunde says: \"Wait—this looks like a movie! And you're doing all of this in one place?\" No on-screen text."
+    },
+    {
+      "shot_id": "shot_06",
+      "duration_sec": 7.5,
+      "location": "loc_tunde_boutique",
+      "characters": ["tunde"],
+      "camera": "Vertical 9:16 bright upbeat medium close-up with gentle handheld energy",
+      "lighting": "Warm sunlit Lagos golden hour pouring through storefront windows, vibrant atmosphere",
+      "dialogue_speaker": "tunde",
+      "dialogue_text": "One week later—orders won't stop coming in! Best decision I made all year.",
+      "veo_prompt": "Vertical 9:16 bright uplifting live-action commercial cinema back inside Tunde's Lagos boutique, now flooded with warm golden-hour sunlight and bustling energy as stylish Nigerian customers browse clothing racks softly blurred in the background. Tunde, in the same olive-green rolled-sleeve linen shirt, glances at his buzzing smartphone and breaks into a joyful, relieved laugh facing the camera. Speaking with genuine excitement in natural Nigerian English, Tunde says: \"One week later—orders won't stop coming in! Best decision I made all year.\" No on-screen text."
+    },
+    {
+      "shot_id": "shot_07",
+      "duration_sec": 7.5,
+      "location": "loc_prea_studio",
+      "characters": ["prea_director"],
+      "camera": "Vertical 9:16 crisp hero medium close-up, slow confident push-in",
+      "lighting": "Glowing metallic-gold studio bokeh against deep royal-navy backdrop, cinema camera softly out of focus",
+      "dialogue_speaker": "prea_director",
+      "dialogue_text": "This December, PREA Enterprise is giving you fifty percent off all promotional videos—plus branding, websites, and AI creative services.",
+      "veo_prompt": "Vertical 9:16 luxury commercial hero shot inside the royal-navy and warm-gold Lagos creative studio. Framed cleanly in the upper-center with soft golden bokeh lights and a blurred cinema camera behind her, the PREA Director—30-year-old Nigerian woman with glossy wavy black hair, white-framed glasses, tailored royal-blue blazer and matching top, gold collar necklace, and silver wristwatch—leans slightly forward toward camera with warm confidence. Speaking clearly in articulate Nigerian English, she says: \"This December, PREA Enterprise is giving you fifty percent off all promotional videos—plus branding, websites, and AI creative services.\" No on-screen text."
+    },
+    {
+      "shot_id": "shot_08",
+      "duration_sec": 7.5,
+      "location": "loc_prea_studio",
+      "characters": ["prea_director"],
+      "camera": "Vertical 9:16 slow graceful push-in, subject framed upper-center leaving clean dark-navy lower third for brand end-card overlay",
+      "lighting": "Warm golden studio rim light, rich royal-navy background",
+      "dialogue_speaker": "prea_director",
+      "dialogue_text": "Book your slot today at prea enterprise dot com, or WhatsApp zero seven zero six, nine seven two, two eight six four.",
+      "veo_prompt": "Vertical 9:16 luxury commercial closing shot inside the royal-navy and gold Lagos creative studio. Framed in the upper half of the frame with clean dark royal-navy negative space across the lower third, the PREA Director in her royal-blue blazer, white-framed glasses, wavy black hair, and gold collar necklace smiles warmly and gestures gently toward the viewer. Speaking crisply and warmly in articulate Nigerian English, she says: \"Book your slot today at prea enterprise dot com, or WhatsApp zero seven zero six, nine seven two, two eight six four.\" Clean film frame with zero text or graphics."
+    }
+  ]
+}

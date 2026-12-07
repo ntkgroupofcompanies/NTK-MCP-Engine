@@ -1,0 +1,239 @@
+{
+  "pack_name": "STICKMAN EXPLAINER — Built-in Character & 66-Pose Roster",
+  "version": "2.0.0",
+  "pose_canvas": "768x768 transparent PNG, aligned baselines across all 6 poses per character",
+  "pose_guide_pdf": "BigWiz_Explainer_Pose_Guide.pdf",
+  "pose_directions_txt": "Pose_Directions.txt",
+  "supports_custom_upload": true,
+  "standard_pose_usage": {
+    "welcome": "Hook / intro greeting, welcoming the viewer",
+    "point-left": "Pointing directly at a headline, stat, or graphic on the viewer's LEFT",
+    "present-right": "Open-palm display shelf presenting a card or visual on the viewer's RIGHT",
+    "think": "Reflective chin-touch for rhetorical questions, mysteries, or 'Wait—why?' beats",
+    "compare": "Both palms up balancing Option A vs Option B / Myth vs Fact / Pros vs Cons"
+  },
+  "characters": [
+    {
+      "id": "paint-stickman",
+      "slot": 1,
+      "name": "Paint-Style Tan Stickman",
+      "framing": "full-body",
+      "vibe": "Dry humor, understated wit, casual YouTube explainer (Casually Explained / Brew vibe)",
+      "best_for": ["everyday psychology", "relatable life topics", "comedy explainers", "social commentary"],
+      "recommended_theme": "whiteboard",
+      "signature_pose": "key-idea",
+      "signature_label": "One idea",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/01_paint-style-tan-stickman/01-01_paint-style-tan-stickman_welcome.png", "label": "Welcome", "description": "Friendly wave greeting the audience" },
+        "point-left": { "file": "poses/01_paint-style-tan-stickman/01-02_paint-style-tan-stickman_point-left.png", "label": "Point left", "description": "Direct horizontal point to graphic on viewer's left" },
+        "present-right": { "file": "poses/01_paint-style-tan-stickman/01-03_paint-style-tan-stickman_present-right.png", "label": "Present right", "description": "Open-palm display presenting graphic on viewer's right" },
+        "think": { "file": "poses/01_paint-style-tan-stickman/01-04_paint-style-tan-stickman_think.png", "label": "Think", "description": "Tilted head, hand on chin thinking" },
+        "compare": { "file": "poses/01_paint-style-tan-stickman/01-05_paint-style-tan-stickman_compare.png", "label": "Compare", "description": "Both palms out balancing two options" },
+        "key-idea": { "file": "poses/01_paint-style-tan-stickman/01-06_paint-style-tan-stickman_key-idea.png", "label": "One idea", "description": "Index finger raised beside head for one key takeaway" },
+        "neutral": { "file": "cutouts/01b_paint_stickman_neutral.png", "label": "Neutral (bonus)", "description": "Classic standing neutral stance from original pack" },
+        "unimpressed": { "file": "cutouts/01a_paint_stickman_unimpressed.png", "label": "Unimpressed (bonus)", "description": "Deadpan half-lidded skeptical reaction from original pack" }
+      }
+    },
+    {
+      "id": "professor-einstein",
+      "slot": 2,
+      "name": "Professor Einstein Stickman",
+      "framing": "full-body",
+      "vibe": "Wise, quirky genius teacher — science, history, big ideas, myth-busting",
+      "best_for": ["science", "physics", "history", "education", "deep dives"],
+      "recommended_theme": "chalkboard",
+      "signature_pose": "atom-model",
+      "signature_label": "Atom model",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/02_professor-einstein/02-01_professor-einstein_welcome.png", "label": "Welcome", "description": "Warm professor wave welcoming viewers" },
+        "point-left": { "file": "poses/02_professor-einstein/02-02_professor-einstein_point-left.png", "label": "Point left", "description": "Pointing left toward formula or headline" },
+        "present-right": { "file": "poses/02_professor-einstein/02-03_professor-einstein_present-right.png", "label": "Present right", "description": "Presenting diagram on viewer's right" },
+        "think": { "file": "poses/02_professor-einstein/02-04_professor-einstein_think.png", "label": "Think", "description": "Pondering chin-touch gesture" },
+        "compare": { "file": "poses/02_professor-einstein/02-05_professor-einstein_compare.png", "label": "Compare", "description": "Weighing two theories with both hands" },
+        "atom-model": { "file": "poses/02_professor-einstein/02-06_professor-einstein_atom-model.png", "label": "Atom model", "description": "Cradling a glowing colored atom model and pointing to its core" }
+      }
+    },
+    {
+      "id": "casual-pointer",
+      "slot": 3,
+      "name": "Casual Cartoon Guy",
+      "framing": "full-body",
+      "vibe": "Friendly, upbeat modern creator — tech tutorials, AI tools, how-to guides",
+      "best_for": ["tech", "AI tutorials", "apps", "step-by-step guides", "productivity"],
+      "recommended_theme": "pop-comic",
+      "signature_pose": "phone-demo",
+      "signature_label": "Phone demo",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/03_casual-cartoon-guy/03-01_casual-cartoon-guy_welcome.png", "label": "Welcome", "description": "Friendly wave intro" },
+        "point-left": { "file": "poses/03_casual-cartoon-guy/03-02_casual-cartoon-guy_point-left.png", "label": "Point left", "description": "Pointing sharply left at callout" },
+        "present-right": { "file": "poses/03_casual-cartoon-guy/03-03_casual-cartoon-guy_present-right.png", "label": "Present right", "description": "Presenting UI/card on viewer's right" },
+        "think": { "file": "poses/03_casual-cartoon-guy/03-04_casual-cartoon-guy_think.png", "label": "Think", "description": "Curious thinking pose" },
+        "compare": { "file": "poses/03_casual-cartoon-guy/03-05_casual-cartoon-guy_compare.png", "label": "Compare", "description": "Comparing two apps or approaches" },
+        "phone-demo": { "file": "poses/03_casual-cartoon-guy/03-06_casual-cartoon-guy_phone-demo.png", "label": "Phone demo", "description": "Holding up and tapping a smartphone display" }
+      }
+    },
+    {
+      "id": "noir-suit",
+      "slot": 4,
+      "name": "Noir Executive Silhouette",
+      "framing": "full-body",
+      "vibe": "Editorial, sharp, Vox/business-doc aesthetic — economics, strategy, geopolitics",
+      "best_for": ["business strategy", "economics", "geopolitics", "case studies", "corporate breakdowns"],
+      "recommended_theme": "corporate-cyan",
+      "signature_pose": "strategy",
+      "signature_label": "Next step",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/04_noir-executive/04-01_noir-executive_welcome.png", "label": "Welcome", "description": "Sleek open-hand welcome" },
+        "point-left": { "file": "poses/04_noir-executive/04-02_noir-executive_point-left.png", "label": "Point left", "description": "Sharp directional point left" },
+        "present-right": { "file": "poses/04_noir-executive/04-03_noir-executive_present-right.png", "label": "Present right", "description": "Presenting data/insight on right" },
+        "think": { "file": "poses/04_noir-executive/04-04_noir-executive_think.png", "label": "Think", "description": "Strategic contemplation pose" },
+        "compare": { "file": "poses/04_noir-executive/04-05_noir-executive_compare.png", "label": "Compare", "description": "Weighing two strategic options" },
+        "strategy": { "file": "poses/04_noir-executive/04-06_noir-executive_strategy.png", "label": "Next step", "description": "Decisive executive presentation gesture" }
+      }
+    },
+    {
+      "id": "storytime-doodle",
+      "slot": 5,
+      "name": "Storytime Doodle",
+      "framing": "waist-up",
+      "vibe": "Expressive YouTube animator vibe — storytelling, plot twists, relatable moments",
+      "best_for": ["storytime", "relatable moments", "internet culture", "funny lessons"],
+      "recommended_theme": "whiteboard",
+      "signature_pose": "surprised",
+      "signature_label": "Plot twist",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/05_storytime-doodle/05-01_storytime-doodle_welcome.png", "label": "Welcome", "description": "Enthusiastic wave (waist-up)" },
+        "point-left": { "file": "poses/05_storytime-doodle/05-02_storytime-doodle_point-left.png", "label": "Point left", "description": "Pointing left at story beat (waist-up)" },
+        "present-right": { "file": "poses/05_storytime-doodle/05-03_storytime-doodle_present-right.png", "label": "Present right", "description": "Open-palm showcase right (waist-up)" },
+        "think": { "file": "poses/05_storytime-doodle/05-04_storytime-doodle_think.png", "label": "Think", "description": "Wondering hand-on-chin (waist-up)" },
+        "compare": { "file": "poses/05_storytime-doodle/05-05_storytime-doodle_compare.png", "label": "Compare", "description": "Shrugging/balancing both sides (waist-up)" },
+        "surprised": { "file": "poses/05_storytime-doodle/05-06_storytime-doodle_surprised.png", "label": "Plot twist", "description": "Wide-eyed hands-on-cheeks shocked reaction (waist-up)" }
+      }
+    },
+    {
+      "id": "gym-stickman",
+      "slot": 6,
+      "name": "Gym Whiteboard Stickman",
+      "framing": "full-body",
+      "vibe": "Gritty, motivated sketch doodle — fitness, habits, health, discipline",
+      "best_for": ["fitness", "habit building", "health", "self-improvement", "discipline"],
+      "recommended_theme": "whiteboard",
+      "signature_pose": "dumbbell-curl",
+      "signature_label": "Dumbbell curl",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/06_gym-whiteboard-stickman/06-01_gym-whiteboard-stickman_welcome.png", "label": "Welcome", "description": "Friendly wave in red athletic tank" },
+        "point-left": { "file": "poses/06_gym-whiteboard-stickman/06-02_gym-whiteboard-stickman_point-left.png", "label": "Point left", "description": "Pointing left at workout/habit rule" },
+        "present-right": { "file": "poses/06_gym-whiteboard-stickman/06-03_gym-whiteboard-stickman_present-right.png", "label": "Present right", "description": "Presenting routine card on right" },
+        "think": { "file": "poses/06_gym-whiteboard-stickman/06-04_gym-whiteboard-stickman_think.png", "label": "Think", "description": "Focused chin-touch analyzing form" },
+        "compare": { "file": "poses/06_gym-whiteboard-stickman/06-05_gym-whiteboard-stickman_compare.png", "label": "Compare", "description": "Comparing two exercises or habits" },
+        "dumbbell-curl": { "file": "poses/06_gym-whiteboard-stickman/06-06_gym-whiteboard-stickman_dumbbell-curl.png", "label": "Dumbbell curl", "description": "Demonstrating controlled dumbbell curl form" }
+      }
+    },
+    {
+      "id": "dark-shadow",
+      "slot": 7,
+      "name": "Dark Shadow Pointer",
+      "framing": "waist-up",
+      "vibe": "Intense, dramatic, stoic — dark psychology, hard truths, mindset hooks",
+      "best_for": ["dark psychology", "mindset", "stoicism", "attention hooks", "mystery"],
+      "recommended_theme": "dark-neon",
+      "signature_pose": "point-to-viewer",
+      "signature_label": "Direct address",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/07_dark-shadow-pointer/07-01_dark-shadow-pointer_welcome.png", "label": "Welcome", "description": "Stoic raised-hand intro (waist-up)" },
+        "point-left": { "file": "poses/07_dark-shadow-pointer/07-02_dark-shadow-pointer_point-left.png", "label": "Point left", "description": "Commanding point left (waist-up)" },
+        "present-right": { "file": "poses/07_dark-shadow-pointer/07-03_dark-shadow-pointer_present-right.png", "label": "Present right", "description": "Presenting insight on right (waist-up)" },
+        "think": { "file": "poses/07_dark-shadow-pointer/07-04_dark-shadow-pointer_think.png", "label": "Think", "description": "Calculating chin-rest pose (waist-up)" },
+        "compare": { "file": "poses/07_dark-shadow-pointer/07-05_dark-shadow-pointer_compare.png", "label": "Compare", "description": "Balancing two stark choices (waist-up)" },
+        "point-to-viewer": { "file": "poses/07_dark-shadow-pointer/07-06_dark-shadow-pointer_point-to-viewer.png", "label": "Direct address", "description": "Dramatic foreshortened point directly at the viewer (waist-up)" }
+      }
+    },
+    {
+      "id": "hoodie-cap",
+      "slot": 8,
+      "name": "Hoodie & Cap Cartoon",
+      "framing": "full-body",
+      "vibe": "High-energy, playful, Gen-Z creator — viral Shorts, trivia, creator tips",
+      "best_for": ["YouTube Shorts", "TikTok explainers", "pop culture", "fun facts"],
+      "recommended_theme": "pop-comic",
+      "signature_pose": "thumbs-up",
+      "signature_label": "Thumbs up",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/08_hoodie-and-cap/08-01_hoodie-and-cap_welcome.png", "label": "Welcome", "description": "Big energetic wave & grin" },
+        "point-left": { "file": "poses/08_hoodie-and-cap/08-02_hoodie-and-cap_point-left.png", "label": "Point left", "description": "Pointing left with energy" },
+        "present-right": { "file": "poses/08_hoodie-and-cap/08-03_hoodie-and-cap_present-right.png", "label": "Present right", "description": "Presenting graphic on right" },
+        "think": { "file": "poses/08_hoodie-and-cap/08-04_hoodie-and-cap_think.png", "label": "Think", "description": "Curious thinking pose" },
+        "compare": { "file": "poses/08_hoodie-and-cap/08-05_hoodie-and-cap_compare.png", "label": "Compare", "description": "Comparing two options" },
+        "thumbs-up": { "file": "poses/08_hoodie-and-cap/08-06_hoodie-and-cap_thumbs-up.png", "label": "Thumbs up", "description": "Big enthusiastic thumbs-up approval / CTA" }
+      }
+    },
+    {
+      "id": "finance-blue-tie",
+      "slot": 9,
+      "name": "Finance Blue-Tie Stickman",
+      "framing": "full-body",
+      "vibe": "Clear, upbeat advisor — personal finance, investing, crypto, career math",
+      "best_for": ["personal finance", "investing", "side hustles", "business metrics", "charts"],
+      "recommended_theme": "whiteboard",
+      "signature_pose": "chart-demo",
+      "signature_label": "Chart demo",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/09_finance-blue-tie/09-01_finance-blue-tie_welcome.png", "label": "Welcome", "description": "Smiling wave intro in blue tie" },
+        "point-left": { "file": "poses/09_finance-blue-tie/09-02_finance-blue-tie_point-left.png", "label": "Point left", "description": "Pointing left at numbers/headline" },
+        "present-right": { "file": "poses/09_finance-blue-tie/09-03_finance-blue-tie_present-right.png", "label": "Present right", "description": "Presenting financial breakdown on right" },
+        "think": { "file": "poses/09_finance-blue-tie/09-04_finance-blue-tie_think.png", "label": "Think", "description": "Thinking over the math" },
+        "compare": { "file": "poses/09_finance-blue-tie/09-05_finance-blue-tie_compare.png", "label": "Compare", "description": "Comparing two investments or strategies" },
+        "chart-demo": { "file": "poses/09_finance-blue-tie/09-06_finance-blue-tie_chart-demo.png", "label": "Chart demo", "description": "Holding and pointing to a rising blue/green growth chart card" }
+      }
+    },
+    {
+      "id": "paper-gold-tie",
+      "slot": 10,
+      "name": "Paper-Sketch Gold-Tie Stickman",
+      "framing": "full-body",
+      "vibe": "Warm, editorial, friendly storybook — history, philosophy, economics, essays",
+      "best_for": ["video essays", "economics", "philosophy", "warm storytelling", "educational explainers"],
+      "recommended_theme": "paper-sketch",
+      "signature_pose": "recap",
+      "signature_label": "Recap",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/10_paper-sketch-gold-tie/10-01_paper-sketch-gold-tie_welcome.png", "label": "Welcome", "description": "Warm gloved-hand wave" },
+        "point-left": { "file": "poses/10_paper-sketch-gold-tie/10-02_paper-sketch-gold-tie_point-left.png", "label": "Point left", "description": "Pointing left at editorial card" },
+        "present-right": { "file": "poses/10_paper-sketch-gold-tie/10-03_paper-sketch-gold-tie_present-right.png", "label": "Present right", "description": "Open-palm presentation right" },
+        "think": { "file": "poses/10_paper-sketch-gold-tie/10-04_paper-sketch-gold-tie_think.png", "label": "Think", "description": "Thoughtful chin-touch" },
+        "compare": { "file": "poses/10_paper-sketch-gold-tie/10-05_paper-sketch-gold-tie_compare.png", "label": "Compare", "description": "Balancing two perspectives" },
+        "recap": { "file": "poses/10_paper-sketch-gold-tie/10-06_paper-sketch-gold-tie_recap.png", "label": "Recap", "description": "Engaged forward lean with raised index finger for final takeaway" }
+      }
+    },
+    {
+      "id": "mr-bean-meme",
+      "slot": 11,
+      "name": "Mr. Bean (Bonus Meme Presenter)",
+      "framing": "waist-up",
+      "vibe": "Comedy gold, reaction cutaways, meme-collage punchlines",
+      "best_for": ["comedy cutaways", "ironic reveals", "meme explainers", "reaction punchlines"],
+      "recommended_theme": "pop-comic",
+      "signature_pose": "comic-reveal",
+      "signature_label": "Comic reveal",
+      "default_pose": "welcome",
+      "poses": {
+        "welcome": { "file": "poses/11_mr-bean/11-01_mr-bean_welcome.png", "label": "Welcome", "description": "Deadpan waving hello (waist-up)" },
+        "point-left": { "file": "poses/11_mr-bean/11-02_mr-bean_point-left.png", "label": "Point left", "description": "Dramatic point left (waist-up)" },
+        "present-right": { "file": "poses/11_mr-bean/11-03_mr-bean_present-right.png", "label": "Present right", "description": "Skeptical palm-up showcase right (waist-up)" },
+        "think": { "file": "poses/11_mr-bean/11-04_mr-bean_think.png", "label": "Think", "description": "Quizzical brow-raised thinking (waist-up)" },
+        "compare": { "file": "poses/11_mr-bean/11-05_mr-bean_compare.png", "label": "Compare", "description": "Weighing absurd options (waist-up)" },
+        "comic-reveal": { "file": "poses/11_mr-bean/11-06_mr-bean_comic-reveal.png", "label": "Comic reveal", "description": "Trademark double-hand theatrical reveal with arched brow (waist-up)" }
+      }
+    }
+  ]
+}

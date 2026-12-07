@@ -1,0 +1,29 @@
+{
+  "project_name": "uploaded_audio_narrative_story",
+  "mode": "audio_to_narrative",
+  "source_audio": "inputs/my_narration.wav",
+  "stt_engine": "naijavox2",
+  "width": 1280,
+  "height": 704,
+  "fps": 24,
+  "subtitles_srt": "captions/auto_transcribed.srt",
+  "music": {
+    "engine": "yue2",
+    "prompt": "Emotional Nollywood cinematic underscore, warm acoustic piano, talking drum pulse, lush strings",
+    "path": "music/story_score.wav",
+    "base_gain_db": -14.0,
+    "fade_out_sec": 3.0
+  },
+  "sfx": [],
+  "scenes": [
+    {
+      "id": "beat_01_auto",
+      "kind": "video",
+      "video_engine": "ltx25_t2v",
+      "video_prompt": "Dawn mist rising over Third Mainland Bridge in Lagos, cinematic golden hour drone shot",
+      "visual": "shots/beat_01.mp4",
+      "foley_prompt": "Distant morning lagoon water and gentle city hum",
+      "duration": 5.0
+    }
+  ]
+}

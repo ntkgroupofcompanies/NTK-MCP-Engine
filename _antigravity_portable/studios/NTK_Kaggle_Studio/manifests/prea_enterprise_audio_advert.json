@@ -1,0 +1,94 @@
+{
+  "project_name": "prea_enterprise_audio_advert",
+  "title": "PREA Enterprise Official Audio Advert (9 Connected Divisions · Lagos, Nigeria)",
+  "source_url": "https://preaenterprise.com/",
+  "source_voice_file": "C:\\Users\\NTK\\Projects\\NTK MCP\\videos\\PREA Enterprise.mp4",
+  "speakers": {
+    "prea": {
+      "display_name": "PREA Enterprise Voice",
+      "engine": "voxcpm2",
+      "voice_description": "Warm, articulate, confident young Nigerian female commercial brand narrator",
+      "ref_wav": "refs/ref_prea_24k.wav",
+      "ref_text": "Do you have a business to promote? A product to sell? Or a big sales campaign coming up? Listen to this.",
+      "visual_profile": "Confident Nigerian brand presenter representing PREA Enterprise across beauty, digital, and business services in Lagos."
+    }
+  },
+  "lines": [
+    {
+      "id": "line_01",
+      "speaker": "prea",
+      "scene_setting": "Warm modern Lagos commercial studio opening",
+      "text": "Launching a brand, planning a big event, or tired of chasing five different vendors across Lagos?",
+      "pause_after_sec": 0.45
+    },
+    {
+      "id": "line_02",
+      "speaker": "prea",
+      "scene_setting": "Brand reveal across PREA's nine divisions",
+      "text": "Meet Prea Enterprise, nine creative, digital, and business divisions working together inside one coordinated professional network.",
+      "pause_after_sec": 0.45
+    },
+    {
+      "id": "line_03",
+      "speaker": "prea",
+      "scene_setting": "Lifestyle, fashion branding, web and AI divisions showcase",
+      "text": "From event beauty styling, custom apparel, and brand graphics, to modern websites, web apps, and practical AI training.",
+      "pause_after_sec": 0.40
+    },
+    {
+      "id": "line_04",
+      "speaker": "prea",
+      "scene_setting": "Media, storytelling, promotion and delivery divisions",
+      "text": "Plus storytelling, AI music media production, strategic promotion, and product sales with dependable delivery.",
+      "pause_after_sec": 0.50
+    },
+    {
+      "id": "line_05",
+      "speaker": "prea",
+      "scene_setting": "24-hour online call to action",
+      "text": "Request a quote, book an appointment, or ask Prea twenty-four hours a day at prea enterprise dot com, or WhatsApp zero seven zero six, nine seven two, two eight six four.",
+      "pause_after_sec": 0.65
+    }
+  ],
+  "ambience": [],
+  "sfx": [
+    {
+      "id": "sfx_open_chime",
+      "path": "sfx/sfx_open_chime.wav",
+      "prompt": "Clean bright modern luxury brand studio chime sparkle stinger, crisp broadcast production",
+      "duration_sec": 2.0,
+      "anchor": "before_line:line_01",
+      "offset_sec": -0.6,
+      "gain_db": -10.0
+    },
+    {
+      "id": "sfx_mid_whoosh",
+      "path": "sfx/sfx_mid_whoosh.wav",
+      "prompt": "Subtle smooth modern radio commercial air whoosh transition, soft polish",
+      "duration_sec": 1.6,
+      "anchor": "before_line:line_03",
+      "offset_sec": -0.35,
+      "gain_db": -12.0
+    },
+    {
+      "id": "sfx_cta_ping",
+      "path": "sfx/sfx_cta_ping.wav",
+      "prompt": "Crisp upbeat warm digital brand confirmation ding tone for commercial ending",
+      "duration_sec": 1.8,
+      "anchor": "before_line:line_05",
+      "offset_sec": -0.3,
+      "gain_db": -11.0
+    }
+  ],
+  "music": {
+    "engine": "ace_step",
+    "caption": "Upbeat modern Lagos Afrobeats corporate commercial instrumental groove, warm clean electric guitar riff, crisp shakers, bright confident feel, 108 BPM, no vocals",
+    "lyrics": "[Instrumental]",
+    "instrumental": true,
+    "path": "music/prea_afrobeats_bed.wav",
+    "duration_sec": 55.0,
+    "intro_sec": 2.0,
+    "fade_out_sec": 3.0,
+    "base_gain_db": -18.0
+  }
+}

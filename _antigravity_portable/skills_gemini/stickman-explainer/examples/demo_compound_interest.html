@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  .hero-grid {
+    position: absolute; inset: 4.5rem 5.5rem 9.5rem 5.5rem;
+    display: grid; grid-template-columns: 1.12fr 0.88fr;
+    align-items: center; gap: 2.5rem;
+  }
+  body.portrait .hero-grid {
+    inset: 4rem 2.2rem 12rem 2.2rem;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    text-align: center;
+  }
+  .compare-grid {
+    position: absolute; inset: 5rem 4.5rem 9.5rem 4.5rem;
+    display: grid; grid-template-columns: 1fr 0.85fr 1fr;
+    align-items: center; gap: 1.8rem;
+  }
+  body.portrait .compare-grid {
+    inset: 3.8rem 2rem 11.5rem 2rem;
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+  .headline { font-size: 4.3rem; }
+  body.portrait .headline { font-size: 3.3rem; }
+  .char-slot { position: relative; height: 30rem; display: flex; justify-content: center; align-items: flex-end; }
+  body.portrait .char-slot { height: 20rem; }
+  .char-slot .se-char-wrap { position: relative; height: 100%; }
+  .char-slot .se-char-img { height: 29rem; }
+  body.portrait .char-slot .se-char-img { height: 19rem; }
+  .stamp-box {
+    display: inline-block;
+    padding: 0.45rem 1.2rem;
+    border: 0.28rem solid var(--accent2);
+    color: var(--accent2);
+    font-family: var(--font-head);
+    font-weight: 900;
+    font-size: 1.8rem;
+    border-radius: 0.65rem;
+    letter-spacing: 0.08em;
+    opacity: 0;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="cam">
+    <!-- BEAT 1: WELCOME -> POINT-LEFT HOOK -->
+    <section class="beat" id="beat1">
+      <div class="hero-grid">
+        <div class="col">
+          <div><span class="kicker" id="k1">MONEY MATH IN 10 SECONDS</span></div>
+          <h1 class="h-title headline" id="t1">Why <span class="hl">Starting Early</span> Beats Earning More</h1>
+          <div style="margin-top:0.6rem;"><span class="stamp-box" id="st1">THE SNOWBALL EFFECT</span></div>
+        </div>
+        <div class="char-slot">
+          <div class="se-char-wrap" id="host1">
+            <div class="se-char-inner">
+              <img class="se-char-img" src="../resources/characters/poses/09_finance-blue-tie/09-01_finance-blue-tie_welcome.png" alt="Finance Stickman">
+            </div>
+            <div class="se-shadow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 2: THINK -> COMPARE -> CHART-DEMO MULTI-POSE ACTING -->
+    <section class="beat" id="beat2">
+      <div class="compare-grid">
+        <div class="se-card col" id="card-left">
+          <span class="se-badge bad">YOU PUT IN</span>
+          <div class="se-stat-num" style="color:var(--muted);font-size:4.2rem;" id="put-in">$72,000</div>
+          <p class="h-sub" style="font-size:1.35rem;">$200/month for 30 years</p>
+        </div>
+
+        <div class="char-slot">
+          <div class="se-char-wrap" id="host2">
+            <div class="se-char-inner">
+              <img class="se-char-img" src="../resources/characters/poses/09_finance-blue-tie/09-04_finance-blue-tie_think.png" alt="Finance Stickman">
+            </div>
+            <div class="se-shadow"></div>
+          </div>
+        </div>
+
+        <div class="se-card col" id="card-right">
+          <span class="se-badge good">COMPOUND VALUE</span>
+          <div class="se-stat-num" style="color:var(--good);font-size:4.2rem;" id="stat-val">$0</div>
+          <p class="h-sub" style="font-size:1.35rem;">At 8% avg annual return</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script>
+const FINANCE = {
+  welcome:         "../resources/characters/poses/09_finance-blue-tie/09-01_finance-blue-tie_welcome.png",
+  "point-left":    "../resources/characters/poses/09_finance-blue-tie/09-02_finance-blue-tie_point-left.png",
+  "present-right": "../resources/characters/poses/09_finance-blue-tie/09-03_finance-blue-tie_present-right.png",
+  think:           "../resources/characters/poses/09_finance-blue-tie/09-04_finance-blue-tie_think.png",
+  compare:         "../resources/characters/poses/09_finance-blue-tie/09-05_finance-blue-tie_compare.png",
+  "chart-demo":    "../resources/characters/poses/09_finance-blue-tie/09-06_finance-blue-tie_chart-demo.png",
+};
+
+SE.scene({
+  duration: 11.0,
+  theme: "whiteboard",
+  captions: true,
+  build(SE) {
+    SE.beat("#beat1", 0.0, 4.6);
+    SE.beat("#beat2", 4.6, 12.5);
+
+    // Beat 1: Welcome wave -> crisp Point-Left at the headline + Snowball stamp!
+    const h1 = SE.char("#host1", {
+      enterAt: 0.12, enterType: "hop", enterDur: 0.6,
+      poses: FINANCE, initialPose: "welcome",
+    });
+    h1.pose(1.5, "point-left")
+      .pointPulse(1.55, 0.45)
+      .nod(2.8, 2, 0.6);
+
+    SE.popIn("#k1", 0.1);
+    SE.wordRise("#t1", 0.35);
+    SE.stamp("#st1", 2.0, { rot: -4 });
+    SE.cam.shake(2.0, 0.65, 0.24).zoom(3.2, 1.06, -2.5, -0.6, 0.7).zoom(4.6, 1.0, 0, 0, 0.35);
+
+    SE.sfx("boing", 0.12, 0.5);
+    SE.sfx("whoosh", 0.35, 0.45);
+    SE.sfx("pop", 1.5, 0.5);
+    SE.sfx("impact", 2.0, 0.6);
+
+    // Beat 2: Think -> Compare (balancing both cards!) -> Signature Chart-Demo reveal!
+    const h2 = SE.char("#host2", {
+      enterAt: 4.7, enterType: "pop", enterDur: 0.48,
+      poses: FINANCE, initialPose: "think",
+    });
+    h2.pose(5.9, "compare")
+      .pose(8.1, "chart-demo")
+      .jump(8.2, 2.8, 0.5);
+
+    SE.popIn("#card-left", 4.85, { rot: -2 });
+    SE.popIn("#card-right", 6.0, { rot: 2 });
+    SE.countUp("#stat-val", 0, 298000, 6.2, 1.6, { prefix: "$" });
+
+    SE.sfx("swoosh", 4.7, 0.5);
+    SE.sfx("pop", 5.9, 0.5);
+    SE.sfx("ding", 7.8, 0.55);
+    SE.sfx("sparkle", 8.2, 0.55);
+  }
+});
+</script>
+</body>
+</html>

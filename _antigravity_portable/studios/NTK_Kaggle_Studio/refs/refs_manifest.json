@@ -1,0 +1,63 @@
+{
+  "amaka_host": {
+    "wav": "ref_amaka_24k.wav",
+    "flac": "ref_amaka_24k.flac",
+    "duration_sec": 9.35,
+    "engine": "voxcpm2",
+    "ref_text": "Even with Holy Land pilgrimage prayers and big campaign talk around us, make sure say peace, character, and real accountability no take back seat."
+  },
+  "tunde_tinubu_for": {
+    "wav": "ref_tunde_24k.wav",
+    "flac": "ref_tunde_24k.flac",
+    "duration_sec": 8.45,
+    "engine": "voxcpm2",
+    "ref_text": "At the same time, pilgrims dey move on Holy Land pilgrimage, while Catholic knights and leaders dey warn say make nobody turn religion or tribe into political weapon."
+  },
+  "ngozi_tinubu_against": {
+    "wav": "ref_ngozi_24k.wav",
+    "flac": "ref_ngozi_24k.flac",
+    "duration_sec": 8.6,
+    "engine": "omnivoice",
+    "ref_text": "Calm down ke? You wan make I calm down when my last bill na fifteen thousand naira, and this new one na seventy-five thousand? Abeg, I want see manager now now!"
+  },
+  "chidi_obi_for": {
+    "wav": "ref_chidi_24k.wav",
+    "flac": "ref_chidi_24k.flac",
+    "duration_sec": 7.55,
+    "engine": "omnivoice",
+    "ref_text": "Oga sir, people dey gather for front already oh, dem no look happy at all. Make I go open gate, or make we wait small?"
+  },
+  "musa_obi_against": {
+    "wav": "ref_musa_24k.wav",
+    "flac": "ref_musa_24k.flac",
+    "duration_sec": 9.0,
+    "engine": "voxcpm2",
+    "ref_text": "When I was young, NEPA was more reliable. Now in my old age, you want to take all my pension for darkness? Tufiakwa!"
+  },
+  "aisha_atiku_for": {
+    "wav": "ref_aisha_24k.wav",
+    "flac": "ref_aisha_24k.flac",
+    "duration_sec": 6.8,
+    "engine": "voxcpm2",
+    "ref_text": "This is absolutely unacceptable. I run three small businesses that depend on your electricity."
+  },
+  "emeka_atiku_against": {
+    "wav": "ref_emeka_24k.wav",
+    "flac": "ref_emeka_24k.flac",
+    "duration_sec": 7.3,
+    "engine": "omnivoice",
+    "ref_text": "Don't give me that government talk. You people sit in air-conditioned offices while we suffer. Where is justice?"
+  },
+  "prea": {
+    "wav": "ref_prea_24k.wav",
+    "duration_sec": 9.4,
+    "engine": "voxcpm2",
+    "ref_text": "Do you have a business to promote? A product to sell? Or a big sales campaign coming up? Listen to this."
+  },
+  "prea_voice_sample": {
+    "wav": "ref_prea_voice_sample_24k.wav",
+    "duration_sec": 7.36,
+    "engine": "voxcpm2",
+    "ref_text": "Jesus Christ, I've seen it. This is beautiful. I love it. Thank you so much, sir."
+  }
+}

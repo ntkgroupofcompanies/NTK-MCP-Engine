@@ -1,0 +1,106 @@
+# ==============================================================================
+# NTK MCP Engine — .gitignore
+# Policy: Keep brain, formats, skills, studios, scripts, and folder structure
+#         (.gitkeep). NEVER commit finished media, downloads, personal docs,
+#         virtual environments, or plaintext secrets/tokens.
+# ==============================================================================
+
+# --- 1. SECRETS, TOKENS, VAULTS & PERSONAL FILES (NEVER COMMIT) ---
+.env
+.env.*
+!.env.example
+*.ntkvault
+_LOCAL_SECRETS_DO_NOT_PUSH/
+documents/Secretes.txt
+documents/*.docx
+documents/*.doc
+*oauth*.json
+!*oauth*.template.json
+mcp_config.json
+!mcp_config.template.json
+*secret*.txt
+*secret*.json
+*credentials*.json
+*.pem
+*.key
+
+# --- 2. MEDIA / OUTPUT FOLDERS (KEEP FOLDER SKELETON VIA .gitkeep ONLY) ---
+audio/**
+!audio/**/
+!audio/**/.gitkeep
+
+images/**
+!images/**/
+!images/**/.gitkeep
+
+videos/**
+!videos/**/
+!videos/**/.gitkeep
+
+music/**
+!music/**/
+!music/**/.gitkeep
+
+download/**
+!download/**/
+!download/**/.gitkeep
+
+# --- 3. FINISHED MEDIA, ARCHIVES, BINARIES & LARGE WORK ARTIFACTS ---
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.ico
+*.psd
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.pdf
+*.docx
+*.doc
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.ckpt
+
+# Re-include required built-in character cutouts & pose guide inside stickman-explainer skill
+!_antigravity_portable/skills_gemini/stickman-explainer/resources/**
+
+# Ignore embedded nested git repos at root ONLY (clean snapshots are bundled in
+# _antigravity_portable/studios/ and restored back to root by restore_ntk_mcp.ps1)
+/NTK_AI_Studios/
+/NTK_Kaggle_Studio/
+
+# Ignore scratch edit temp folders
+AI-MICRO-DRAMA/**/_work/
+
+# --- 4. PYTHON / NODE / OS / IDE CACHES ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

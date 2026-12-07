@@ -1,0 +1,22 @@
+# Python / Notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & local overrides (NEVER commit credentials)
+.env
+.env.*
+*Secret*
+*secret*
+*token*
+*.key
+*.pem
+
+# Generated test outputs & scratch artifacts
+*.log
+outputs/
+tmp/
+.ntk_tmp/
+kaggle_drama_*.mp3
+kaggle_drama_*.wav
+kaggle_handoff_*.zip

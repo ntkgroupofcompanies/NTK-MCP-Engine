@@ -1,0 +1,54 @@
+{
+  "show": "PreaBeauty Street Talk",
+  "topic": "Would You Forgive a Cheating Partner for ₦10 Million?",
+  "slug": "preabeauty_street_talk_forgive_cheating_10m",
+  "environment": "Bustling Lagos open-air pedestrian market walkway (Balogun / Tejuosho style) — colorful Ankara fabric stalls, umbrellas, produce baskets, active shoppers & traders walking/buying/selling, ZERO vehicles/cars/buses.",
+  "ambient_soundscape": "Very faint Lagos open-air pedestrian marketplace bed (soft crowd murmur, distant trader voices, footsteps) — ZERO vehicle engines, ZERO car horns.",
+  "socials": {
+    "youtube": "@PreaBeauty",
+    "facebook": "Milago",
+    "website": "preaenterprise.com"
+  },
+  "clips": [
+    {
+      "id": "clip_01_hook_intro",
+      "file": "03_clips/raw_01.mp4",
+      "duration_sec": 8,
+      "role": "Scroll-Stopper Hook & Presenter Intro",
+      "dialogue": "Ten million Naira to forgive a cheating partner?! I'm Prea on PreaBeauty Street Talk, live in Lagos market today—let's hear the truth!",
+      "vfx": ["top_hook_banner", "cash_alert_ping"]
+    },
+    {
+      "id": "clip_02_opay_instant_fold",
+      "file": "03_clips/raw_02.mp4",
+      "duration_sec": 8,
+      "role": "Interview 1 — Stylish Young Lagos Babe (Instant Fold)",
+      "dialogue": "PREA: Sister, ten million Naira to forgive cheating—yes or no? BABE: Never! God forbid... wait—ten million cash or transfer? Hold on, let me call out my OPay!",
+      "vfx": ["whip_pan_in", "micro_punch_zoom", "record_scratch", "bank_alert_ping", "tally_1_0"]
+    },
+    {
+      "id": "clip_03_lagos_accountant",
+      "file": "03_clips/raw_03.mp4",
+      "duration_sec": 8,
+      "role": "Interview 2 — Deadpan Lagos Guy (50M Math)",
+      "dialogue": "PREA: Bro, would you forgive your babe for ten million Naira? GUY: Ten million? Tell her to cheat five times so we hit fifty million—I go even drive her there myself!",
+      "vfx": ["whip_pan_in", "micro_punch_zoom", "vine_boom", "crowd_laugh", "tally_2_0"]
+    },
+    {
+      "id": "clip_04_market_auntie_twist",
+      "file": "03_clips/raw_04.mp4",
+      "duration_sec": 8,
+      "role": "Interview 3 — Iconic Lagos Market Auntie (Collect & Run Mic-Drop)",
+      "dialogue": "PREA: Mummy, what about you—ten million Naira to forgive? AUNTIE: Forgive am?! My sister, collect the ten million first, buy two shops for Balogun, then still pack your load and go!",
+      "vfx": ["whip_pan_in", "micro_punch_zoom", "cash_cha_ching", "crowd_gasp_laugh", "tally_2_1_twist"]
+    },
+    {
+      "id": "clip_05_outro_cta",
+      "file": "03_clips/raw_05.mp4",
+      "duration_sec": 8,
+      "role": "Comment-Bait & Brand Plug CTA Outro",
+      "dialogue": "Lagos people no get chill! Comment 10M or NEVER below! Subscribe to PreaBeauty on YouTube, follow Milago on Facebook, and visit preaenterprise.com!",
+      "vfx": ["whip_pan_in", "outro_cta_card_hold"]
+    }
+  ]
+}

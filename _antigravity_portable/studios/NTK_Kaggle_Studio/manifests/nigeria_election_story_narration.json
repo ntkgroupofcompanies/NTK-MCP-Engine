@@ -1,0 +1,86 @@
+{
+  "project_name": "nigeria_election_story_narration",
+  "title": "Nigeria's Upcoming Election: Voices, Hopes & The Way Forward (60s Story Narration)",
+  "source_voice_file": "C:\\Users\\NTK\\Projects\\NTK MCP\\audio\\Voice samples\\PREA-Voice.ogg",
+  "speakers": {
+    "prea_voice_sample": {
+      "display_name": "PREA Narrator",
+      "engine": "voxcpm2",
+      "voice_description": "Warm, reflective, authentic Nigerian female storyteller",
+      "ref_wav": "refs/ref_prea_voice_sample_24k.wav",
+      "ref_text": "Jesus Christ, I've seen it. This is beautiful. I love it. Thank you so much, sir.",
+      "visual_profile": "Nigerian storyteller narrating everyday reflections across Lagos, Abuja, Kano, and Enugu ahead of the upcoming election."
+    }
+  },
+  "lines": [
+    {
+      "id": "line_01",
+      "speaker": "prea_voice_sample",
+      "scene_setting": "Early morning across Nigerian cities as citizens begin their day",
+      "text": "Across Nigeria today, from early morning bus stops in Lagos to quiet evening compound talks in Abuja, Kano, and Enugu, one big question fills the air.",
+      "pause_after_sec": 0.45
+    },
+    {
+      "id": "line_02",
+      "speaker": "prea_voice_sample",
+      "scene_setting": "Everyday Nigerians weighing daily life against future hopes",
+      "text": "Another decisive election is drawing closer, and everywhere you listen, Nigerians are weighing the weight of daily life against the promise of a better tomorrow.",
+      "pause_after_sec": 0.45
+    },
+    {
+      "id": "line_03",
+      "speaker": "prea_voice_sample",
+      "scene_setting": "Balanced perspectives from markets, offices, and households",
+      "text": "Some believe tough economic reforms need time and continuity to finally bear fruit, while others insist families and small businesses deserve faster relief on food, power, and security.",
+      "pause_after_sec": 0.50
+    },
+    {
+      "id": "line_04",
+      "speaker": "prea_voice_sample",
+      "scene_setting": "Young citizens and communities discussing leadership and electoral trust",
+      "text": "Between shifting political alliances and fresh voices demanding honest leadership, millions of citizens are asking whether the next ballot will truly reflect the will of the people.",
+      "pause_after_sec": 0.55
+    },
+    {
+      "id": "line_05",
+      "speaker": "prea_voice_sample",
+      "scene_setting": "Warm direct invitation to listeners to share their voice",
+      "text": "Now we want to hear directly from you. What do you think about Nigeria's upcoming election, who are you planning to vote for, and what do you believe is the real way forward?",
+      "pause_after_sec": 0.65
+    }
+  ],
+  "ambience": [
+    {
+      "id": "amb_morning_nigeria",
+      "path": "sfx/amb_morning_nigeria.wav",
+      "prompt": "Gentle peaceful early morning Nigerian neighborhood atmosphere with distant soft birds and subtle warm outdoor air, very quiet",
+      "duration_sec": 10.0,
+      "loop": true,
+      "gain_db": -23.0,
+      "start_sec": 0.0,
+      "end_sec": 18.0
+    }
+  ],
+  "sfx": [
+    {
+      "id": "sfx_reflect_chime",
+      "path": "sfx/sfx_reflect_chime.wav",
+      "prompt": "Soft warm African wooden marimba reflective broadcast accent chime, subtle and gentle",
+      "duration_sec": 2.0,
+      "anchor": "before_line:line_05",
+      "offset_sec": -0.35,
+      "gain_db": -13.0
+    }
+  ],
+  "music": {
+    "engine": "ace_step",
+    "caption": "Warm reflective modern Nigerian storytelling instrumental, gentle fingerpicked acoustic guitar, subtle soft talking drum pulse, emotional hopeful documentary mood, 86 BPM, no vocals",
+    "lyrics": "[Instrumental]",
+    "instrumental": true,
+    "path": "music/nigeria_story_bed.wav",
+    "duration_sec": 65.0,
+    "intro_sec": 2.0,
+    "fade_out_sec": 3.0,
+    "base_gain_db": -19.0
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "project_slug": "prea_hollywood_flagship",
+  "title": "THE UNSEEN — PREA Enterprise Flagship Hollywood Commercial",
+  "target_duration_sec": 82,
+  "video_model": "Omni 1.2 Flash (Google Flow — Chrome 1G MOAY)",
+  "audio_rule": "Omni produces clean spoken dialogue and subtle room tone ONLY (zero music). Separate Hollywood orchestral score + 7 cinematic SFX generated on Google Colab Pro.",
+  "colab_audio_plan": {
+    "music": {
+      "studio": "11_MUSIC_YuE2_MiniMax3_Studio",
+      "engine": "minimax_music3",
+      "output": "04_audio/music/prea_hollywood_score.wav",
+      "duration_sec": 90,
+      "prompt": "Epic Hollywood movie trailer orchestral-hybrid instrumental soundtrack, no vocals, starting with brooding minimal solo cello and deep cinematic sub-pulse for 20 seconds, then building smoothly into driving cinematic strings, rhythmic hybrid percussion, and warm soaring brass swells, culminating in an inspiring triumphant orchestral finale chord, film score mastering, wide dynamic range."
+    },
+    "sfx": [
+      { "id": "sfx_01_deep_boom", "output": "04_audio/sfx/sfx_01_deep_boom.wav", "duration_sec": 3.0, "prompt": "Deep Hollywood cinema trailer sub-bass boom impact with dark resonant low-end tail, clean foley" },
+      { "id": "sfx_02_whip_whoosh", "output": "04_audio/sfx/sfx_02_whip_whoosh.wav", "duration_sec": 1.5, "prompt": "Sleek smooth cinematic film transition air whip-pan whoosh swish, crisp modern movie trailer sound design" },
+      { "id": "sfx_03_shutter_flash", "output": "04_audio/sfx/sfx_03_shutter_flash.wav", "duration_sec": 2.0, "prompt": "Luxury fashion studio camera shutter click burst with soft studio strobe flash pop and smooth air sweep" },
+      { "id": "sfx_04_app_chime_rise", "output": "04_audio/sfx/sfx_04_app_chime_rise.wav", "duration_sec": 2.0, "prompt": "Clean futuristic mobile app UI glass swipe and ascending warm crystalline notification chime, sleek tech sound design" },
+      { "id": "sfx_05_ai_pulse", "output": "04_audio/sfx/sfx_05_ai_pulse.wav", "duration_sec": 2.2, "prompt": "Subtle cinematic futuristic AI holographic interface harmonic pulse sweep, sleek high-tech movie transition" },
+      { "id": "sfx_06_trailer_riser", "output": "04_audio/sfx/sfx_06_trailer_riser.wav", "duration_sec": 3.5, "prompt": "Dramatic Hollywood movie trailer tension riser swelling smoothly with reversed cymbal and sub-bass build" },
+      { "id": "sfx_07_finale_braam", "output": "04_audio/sfx/sfx_07_finale_braam.wav", "duration_sec": 3.5, "prompt": "Warm epic Hollywood cinema logo reveal impact chord with deep low hit and shimmering ethereal decay" }
+    ]
+  },
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "ref_files": ["02_references/characters/client_david_app.jpg"],
+      "transition_after": { "type": "smoothleft", "dur": 0.45, "sfx": "sfx_02_whip_whoosh" },
+      "dialogue_speaker": "David",
+      "dialogue_text": "We built something brilliant... and nobody even knows we exist.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Inside a moody, dimly lit midnight-blue tech workspace illuminated only by laptop screen glow, David (matching the attached portrait of the young Nigerian male founder with low-cut fade, neat short beard, dark crew-neck tee) stares grimly at a stalled app prototype, exhaling heavily. Smooth slow camera glide to the right into shadow, shallow depth of field, subtle film grain. Speaking with quiet raw intensity: \"We built something brilliant... and nobody even knows we exist.\" Audio: clean close-mic spoken dialogue and subtle realistic room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_02",
+      "ref_files": ["02_references/characters/client_amaka_makeup.jpg"],
+      "transition_after": { "type": "dissolve", "dur": 0.45, "sfx": null },
+      "dialogue_speaker": "Amaka",
+      "dialogue_text": "One night to make an impression—and I don't even look camera-ready.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. In a dim, atmospheric backstage dressing room with soft warm mirror bulbs and dark moody shadows, Amaka (matching the attached portrait of the young Nigerian woman with sleek natural hair updo, bare natural face, dark top) looks anxiously into the mirror beside untouched cosmetics before a major event. Smooth slow dolly push-in, cinematic depth of field. Speaking with quiet urgency: \"One night to make an impression—and I don't even look camera-ready.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_03",
+      "ref_files": ["02_references/characters/client_zainab_ai.png"],
+      "transition_after": { "type": "fadeblack", "dur": 0.55, "sfx": "sfx_01_deep_boom" },
+      "dialogue_speaker": "Zainab",
+      "dialogue_text": "Five agencies. Zero results. The world is moving with AI—and we're falling behind.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Inside a quiet late-night modern office with rain-streaked glass windows and deep slate shadows, Zainab (matching the attached portrait of the Nigerian woman with long black box braids, olive knitted cardigan over rust-terracotta top) sits overwhelmed among open laptops and paperwork, shaking her head slightly. Smooth cinematic camera arc gliding into deep shadow. Speaking with genuine exhaustion: \"Five agencies. Zero results. The world is moving with AI—and we're falling behind.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_04",
+      "ref_files": ["02_references/characters/advertiser_host.jpg"],
+      "transition_after": { "type": "smoothright", "dur": 0.45, "sfx": "sfx_02_whip_whoosh" },
+      "dialogue_speaker": "Lead Advertiser",
+      "dialogue_text": "Every great business hits a wall—until the right network steps into the frame.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Warm amber sunlight slices dramatically across a sleek dark-navy and glass architectural corridor. The Lead Advertiser (matching the attached portrait: confident Nigerian woman with glossy wavy black hair, bold white-framed glasses, tailored royal-blue blazer over matching royal-blue top, gold collar necklace, silver wristwatch) strides purposefully toward camera in a silky Steadicam pull-back. Speaking with commanding movie-trailer poise: \"Every great business hits a wall—until the right network steps into the frame.\" Audio: clean close-mic spoken dialogue and subtle footsteps/room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_05",
+      "ref_files": ["02_references/characters/ceo_prea_portrait.png", "02_references/characters/ceo_prea_full.png"],
+      "transition_after": { "type": "dissolve", "dur": 0.45, "sfx": "sfx_03_shutter_flash" },
+      "dialogue_speaker": "PREA CEO",
+      "dialogue_text": "At PREA Enterprise, you don't chase disconnected vendors. You step into one powerhouse.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Sweeping Steadicam orbit inside a breathtaking dark glass executive creative headquarters overlooking glowing twilight city lights. The CEO of PREA Enterprise (strictly matching the attached portraits: radiant young Nigerian founder with glossy curly black bob and side-braided cornrow accent, diamond stud earrings, dainty pendant necklace, tailored royal-blue tie-neck blouse and cream trousers) turns smoothly from the panoramic window to face camera with calm, unstoppable executive grace. Warm golden key light and deep navy atmosphere. Speaking with poised authority: \"At PREA Enterprise, you don't chase disconnected vendors. You step into one powerhouse.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_06",
+      "ref_files": ["02_references/characters/client_amaka_makeup.jpg"],
+      "transition_after": { "type": "smoothleft", "dur": 0.45, "sfx": "sfx_04_app_chime_rise" },
+      "dialogue_speaker": "Lead Advertiser (VO)",
+      "dialogue_text": "Editorial makeup and cosmetics that make you unforgettable under every spotlight.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Inside a dramatic luxury beauty and cosmetics studio bathed in warm golden spotlights and soft dark bokeh, Amaka (matching the attached portrait of the young Nigerian woman with sleek natural hair updo) is now transformed with radiant luxury editorial makeup as a makeup artist's brush gently finishes her glowing cheek; Amaka turns smoothly toward camera with dazzling, fearless confidence. Silky cinematic pull-back. Confident female voiceover speaks clearly: \"Editorial makeup and cosmetics that make you unforgettable under every spotlight.\" Audio: clean spoken voiceover and subtle studio room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_07",
+      "ref_files": ["02_references/characters/client_david_app.jpg"],
+      "transition_after": { "type": "smoothright", "dur": 0.45, "sfx": "sfx_05_ai_pulse" },
+      "dialogue_speaker": "David",
+      "dialogue_text": "Our mobile app and website launched in record time—and customers are pouring in.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Inside a sleek dark modern digital product studio bathed in cool royal-blue and warm amber monitor light showing a polished live website interface behind him, David (matching the attached portrait: young Nigerian male founder, low-cut fade, short beard, dark fitted top) holds up a sleek smartphone showing a crisp modern mobile app UI and breaks into a proud triumphant smile. Smooth cinematic push-in. Speaking with authentic excitement: \"Our mobile app and website launched in record time—and customers are pouring in.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_08",
+      "ref_files": ["02_references/characters/client_zainab_ai.png"],
+      "transition_after": { "type": "dissolve", "dur": 0.45, "sfx": "sfx_03_shutter_flash" },
+      "dialogue_speaker": "Zainab",
+      "dialogue_text": "Their hands-on AI training upgraded how our entire team works in days.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Inside a stunning glass-walled executive boardroom with warm tungsten accents and glowing AI workflow screens, Zainab (matching the attached portrait: Nigerian woman with long black box braids, olive ribbed knit cardigan over rust-terracotta top) smiles brightly alongside engaged colleagues taking notes, then looks toward camera with confident breakthrough energy. Smooth lateral Steadicam glide. Speaking warmly and clearly: \"Their hands-on AI training upgraded how our entire team works in days.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_09",
+      "ref_files": ["02_references/characters/client_adeyemi_promo.png"],
+      "transition_after": { "type": "dissolve", "dur": 0.50, "sfx": "sfx_06_trailer_riser" },
+      "dialogue_speaker": "Chief Mrs. Adeyemi",
+      "dialogue_text": "When PREA shot our promotional film, our brand finally looked as powerful as it truly is.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. On a dramatic high-budget dark film soundstage with a cinema camera gliding on dolly tracks, warm amber rim spotlights, and subtle atmospheric haze, Chief Mrs. Adeyemi (strictly matching the attached portrait: distinguished Nigerian woman in regal red-and-gold Ankara dress, sculpted matching gele headwrap, gold necklace and earrings) speaks magnetically into the studio lens as the camera arcs around her. Speaking with proud regal warmth: \"When PREA shot our promotional film, our brand finally looked as powerful as it truly is.\" Audio: clean close-mic spoken dialogue and subtle soundstage room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_10",
+      "ref_files": ["02_references/characters/ceo_prea_full.png", "02_references/characters/advertiser_host.jpg"],
+      "transition_after": { "type": "dissolve", "dur": 0.45, "sfx": null },
+      "dialogue_speaker": "Lead Advertiser",
+      "dialogue_text": "Makeup. Mobile apps. Websites. AI training. Promotional videos—engineered under one roof.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Grand Steadicam push-in inside PREA Enterprise's dark royal-navy and warm-gold flagship creative headquarters with cinema cameras and glowing displays softly blurred behind them. The PREA CEO (matching attached portrait: curly black bob with side braid, royal-blue tie-neck blouse, cream trousers) and the Lead Advertiser (matching attached portrait: wavy black hair, bold white-framed glasses, royal-blue blazer, gold collar necklace) stand powerfully side by side. The Lead Advertiser speaks directly into camera with rising cinematic conviction: \"Makeup. Mobile apps. Websites. AI training. Promotional videos—engineered under one roof.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_11",
+      "ref_files": ["02_references/characters/ceo_prea_portrait.png"],
+      "transition_after": { "type": "dissolve", "dur": 0.50, "sfx": "sfx_07_finale_braam" },
+      "dialogue_speaker": "PREA CEO",
+      "dialogue_text": "We don't just create. We elevate—so your business is impossible to ignore.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Dramatic, intimate hero close-up of the PREA Enterprise CEO (strictly matching attached portrait: radiant young Nigerian founder with glossy curly black bob and side-braided cornrow accent, diamond stud earrings, dainty pendant necklace, royal-blue executive attire) illuminated by sculpted warm golden rim light against deep midnight-navy depth of field. Slow emotional push-in. Looking straight into the lens with magnetic calm conviction, she says: \"We don't just create. We elevate—so your business is impossible to ignore.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    },
+    {
+      "shot_id": "shot_12",
+      "ref_files": ["02_references/characters/advertiser_host.jpg"],
+      "transition_after": null,
+      "hold_tail_sec": 3.5,
+      "dialogue_speaker": "Lead Advertiser",
+      "dialogue_text": "Start your transformation today at prea enterprise dot com, or WhatsApp zero seven zero six, nine seven two, two eight six four.",
+      "omni_prompt": "Hollywood 35mm anamorphic live-action cinema. Closing hero shot inside the dark midnight-navy and warm-gold flagship creative headquarters. Framed in the upper half of the frame with generous clean dark-navy negative space across the lower third, the Lead Advertiser (matching attached portrait: wavy black hair, white-framed glasses, royal-blue blazer, gold collar necklace) smiles warmly and gestures gently toward the viewer. Slow graceful push-in. Speaking crisply and warmly: \"Start your transformation today at prea enterprise dot com, or WhatsApp zero seven zero six, nine seven two, two eight six four.\" Audio: clean close-mic spoken dialogue and subtle room tone only. STRICTLY NO background music, NO soundtrack, NO score. Zero on-screen text."
+    }
+  ]
+}

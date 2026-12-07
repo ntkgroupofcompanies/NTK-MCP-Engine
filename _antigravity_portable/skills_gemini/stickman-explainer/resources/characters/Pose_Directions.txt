@@ -1,0 +1,59 @@
+EXPLAINER POSE DIRECTIONS
+
+Use the matching character from the roster as the image reference. Select a character below, then insert its final gesture and character description into the common prompt.
+
+COMMON PROMPT
+
+Prepare a professional transparent pose sprite sheet for use in explainer-video editing. Use the supplied cropped roster illustration/photo as the sole identity and style reference. Produce exactly SIX separate appearances of that SAME person. Layout is a wide 3:2 canvas, ideally 3072 by 2048, organized in exactly THREE equal columns by TWO equal rows. Invisible grid only. Each cell has only one complete subject and comfortably fits every visible finger, hair tip and foot (or the waist crop if specifically specified). Center each figure independently in its own cell at the same scale, suspend each with roomy transparent outer and middle gutters. Align the bases across each row, characters about 80% of cell height. The interiors stay opaque, canvas truly empty alpha, no scenery, shadows on the ground, captions, numbers, patterns, divider lines or floating symbols. Maintain the reference character's exact materials, palette, silhouette, costume and relative head size in every cell. Different gestures should read from across a video frame. Poses in mandatory row-major order:
+1 top left: welcome the audience with one open hand raised, palm forward, warm or in-character expression.
+2 top middle: turn toward the viewer's LEFT and extend an index finger horizontally all the way to the LEFT edge of the cell, off the body toward the margin. Other arm relaxed. This is a strong directional point.
+3 top right: turn gently toward the viewer's RIGHT and present an imaginary graphic off to the RIGHT, elbow bent and hand held palm upward like a display shelf; look toward the open palm.
+4 bottom left: reflective thinking pose, head tilted, finger or hand touches the chin, other arm supports the elbow.
+5 bottom middle: compare two options, arms spread to opposite sides, both palms facing up as if balancing imaginary objects, one palm a little higher.
+6 bottom right: [FINAL GESTURE]
+Identity and framing across all six poses: [CHARACTER DESCRIPTION]
+Make the six silhouettes easy to separate as individual video overlay PNGs. Only the one character and any prop specified for the corresponding pose.
+
+01   Paint-Style Tan Stickman
+Small smile, upright stance and one index finger raised beside the head for one important idea.
+Full body, gentle whiteboard paint illustration, original large bald warm tan circular head with slight ochre brush shading, sparse brows and dot eyes, long rounded white tunic with faint gray wash, thin black line limbs, oval black shoes. Understated friendly expressions; keep its naive flat style.
+
+02   Professor Einstein Stickman
+Cradle a small graphic atom model in one palm and indicate its center with the other index finger. Show two or three simple connected colored orbital curves and a central sphere.
+Full body, original small elderly science professor, wild white hair, fluffy white mustache, rectangular black glasses, peach face, charcoal-gray tunic with simple slender black stick limbs and black oval shoes. Match the illustrated roster man.
+
+03   Casual Cartoon Guy
+Hold an ordinary upright smartphone chest-high, display outward, and tap it with the other index finger. Draw a simple blank blue screen.
+Full body, same youthful friendly 2D cartoon host with tousled black hair, large dark eyes, pale skin, loose black crew-neck T-shirt, cuffed blue denim shorts, white lace-up sneakers. Slim arms and same line weight. Casual shorts visible in every pose.
+
+04   Noir Executive Silhouette
+Make a decisive forward open-hand chopping gesture, one hand high and one near the jacket, with shoulders squared. Geometric business-presentation silhouette.
+Full body, exactly the reference's graphic corporate noir apparition with tall angular black faceted head, no facial features, near-black fitted business suit and trousers, ivory shirt wedge, slim turquoise tie and delicate sharp cyan rim. Long angular limbs, geometric shoes and fingers. Use body and head tilt for acting; keep filled black silhouette and thin cyan edges visible on light or dark.
+
+05   Storytime Doodle
+React to a surprising detail in a story: widen the eyes, open the mouth and bring both hands up to the cheeks. Put the emphasis in the face and hands.
+WAIST-UP cutouts, consistent clean horizontal lower edge at waist as in the source. Same simple white round bald head, expressive small black eyes, tiny triangle nose, large toothy expression when appropriate, near-white body with crisp black hand-drawn outline and faint pale-cyan edge shading. Hands and torso remain solid white, never hollow. Match the original awkward storytime comic.
+
+06   Gym Whiteboard Stickman
+Demonstrate a controlled curl with one small charcoal dumbbell, elbow tucked at the waist and forearm lifting. Other hand indicates the elbow.
+Full body, same minimal gym whiteboard stick figure, round white head with a few thin black hair strokes, slender stick limbs, coral-red sleeveless athletic tank top, little white outlined oval feet. Clean simple black marker lines, flat white face, athletic but narrow. Only the last pose uses gym equipment.
+
+07   Dark Shadow Pointer
+Look directly into camera with one strongly foreshortened hand and index finger pointing toward the viewer, showing the two white eyes above the hand.
+WAIST-UP cutouts, consistent lower edge at the waist. Dramatic black-ink muscular mannequin from the reference, featureless dark oval face with two solid bright white round eyes, strong shoulders, crisp thin ivory/silver rim highlights that separate each limb from the torso. Black silhouette remains fully opaque even on alpha. Face stays abstract. Restrained comic-noir lighting with a clear hand silhouette.
+
+08   Hoodie & Cap Cartoon
+Lean slightly toward the viewer and flash one big, unmistakable thumbs-up, the other hand resting on the hip.
+Full body, same high-energy black-and-white ink cartoon, oversized expressive white eyes and bulb nose, big toothy grin, backward black baseball cap with white strap, black hoodie and white drawstrings, skinny black stick legs and broad solid black shoes. Preserve the expressive clean comic line and outfit.
+
+09   Finance Blue-Tie Stickman
+Hold a small white rectangular card clearly in front with a simple rising set of blue bars and a green diagonal line. Point to the rising bars with the other hand; the chart uses shapes only.
+Full body, original simple whiteboard finance host: white circular head outlined in black, two little black hair flicks, black oval eyes, small smiling mouth, thin black stick arms and legs, black oval feet, long bright BLUE necktie as its slender torso. Use the clean economical drawing of the reference. The graph handout appears in the last pose only.
+
+10   Paper-Sketch Gold-Tie Stickman
+Mark the final takeaway with a single raised index finger and an engaged forward lean, other hand over the chest, gold tie visible.
+Full body, same lightly textured hand-drawn paper-sketch figure. Large round white head, little wispy black hair strands, oval eyes and curved mouth, white collared trapezoidal shirt with delicate gray pencil hatching, golden-yellow tie, long black soft curved arms, white mitten-like hands and shoes. Keep only the character's interior drawing on transparent canvas.
+
+11   Mr. Bean
+Perform his trademark theatrical reveal: tip the head with an arched eyebrow, frame an imaginary object to the side with one open hand above and the other below, eyes following the audience. Clear separation between the hands.
+Photorealistic WAIST-UP studio cutouts of the adult comedy character Mr. Bean from the supplied photograph, with the same face, expressive thick brows, dark side-parted hair, slim build, brown tweed jacket, white dress shirt and muted dark red tie. Keep photographic skin, believable human hands, natural vintage studio lighting, clean common waist-level crop, and his subtle, playful deadpan acting.

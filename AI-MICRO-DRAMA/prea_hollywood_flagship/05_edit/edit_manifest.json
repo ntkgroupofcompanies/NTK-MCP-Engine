@@ -1,0 +1,43 @@
+{
+  "slug": "prea_hollywood_flagship",
+  "title": "THE UNSEEN — PREA Enterprise Flagship Hollywood Commercial",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "clips": [
+    { "shot": "shot_01", "raw": "raw_06.mp4", "path": "03_clips/shot_01.mp4", "dur": 7.0, "crop": "iw*0.95:ih*0.92", "xfade_after": { "type": "smoothleft", "dur": 0.45 } },
+    { "shot": "shot_02", "raw": "raw_08.mp4", "path": "03_clips/shot_02.mp4", "dur": 7.0, "crop": "iw:ih*0.86", "xfade_after": { "type": "dissolve", "dur": 0.45 } },
+    { "shot": "shot_03", "raw": "raw_01.mp4", "path": "03_clips/shot_03.mp4", "dur": 7.0, "crop": "iw*0.92:ih*0.92", "xfade_after": { "type": "fadeblack", "dur": 0.55 } },
+    { "shot": "shot_04", "raw": "raw_05.mp4", "path": "03_clips/shot_04.mp4", "dur": 7.0, "crop": null, "xfade_after": { "type": "smoothright", "dur": 0.45 } },
+    { "shot": "shot_05", "raw": "raw_04.mp4", "path": "03_clips/shot_05.mp4", "dur": 7.0, "crop": null, "xfade_after": { "type": "dissolve", "dur": 0.45 } },
+    { "shot": "shot_06", "raw": "raw_10.mp4", "path": "03_clips/shot_06.mp4", "dur": 7.0, "crop": null, "xfade_after": { "type": "smoothleft", "dur": 0.45 } },
+    { "shot": "shot_07", "raw": "raw_02.mp4", "path": "03_clips/shot_07.mp4", "dur": 7.0, "crop": null, "xfade_after": { "type": "smoothright", "dur": 0.45 } },
+    { "shot": "shot_08", "raw": "raw_11.mp4", "path": "03_clips/shot_08.mp4", "dur": 7.0, "crop": null, "xfade_after": { "type": "dissolve", "dur": 0.45 } },
+    { "shot": "shot_09", "raw": "raw_07.mp4", "path": "03_clips/shot_09.mp4", "dur": 7.0, "crop": null, "xfade_after": { "type": "dissolve", "dur": 0.50 } },
+    { "shot": "shot_10", "raw": "raw_09.mp4", "path": "03_clips/shot_10.mp4", "dur": 7.0, "crop": "iw:ih*0.86", "xfade_after": { "type": "dissolve", "dur": 0.45 } },
+    { "shot": "shot_11", "raw": "raw_03.mp4", "path": "03_clips/shot_11.mp4", "dur": 7.0, "crop": null, "xfade_after": { "type": "dissolve", "dur": 0.50 } },
+    { "shot": "shot_12", "raw": "raw_12.mp4", "path": "03_clips/shot_12.mp4", "dur": 7.0, "crop": "iw:ih*0.74:0:ih*0.07", "hold_tail_sec": 3.5, "xfade_after": null }
+  ],
+  "score": {
+    "path": "04_audio/music/prea_hollywood_score.wav",
+    "base_volume": 0.34,
+    "finale_volume": 0.62
+  },
+  "sfx_cues": [
+    { "path": "04_audio/sfx/sfx_02_whip_whoosh.wav", "at_sec": 6.15, "volume": 0.55 },
+    { "path": "04_audio/sfx/sfx_01_deep_boom.wav", "at_sec": 19.25, "volume": 0.72 },
+    { "path": "04_audio/sfx/sfx_02_whip_whoosh.wav", "at_sec": 25.75, "volume": 0.55 },
+    { "path": "04_audio/sfx/sfx_03_shutter_flash.wav", "at_sec": 32.30, "volume": 0.50 },
+    { "path": "04_audio/sfx/sfx_04_app_chime_rise.wav", "at_sec": 38.85, "volume": 0.52 },
+    { "path": "04_audio/sfx/sfx_05_ai_pulse.wav", "at_sec": 45.35, "volume": 0.50 },
+    { "path": "04_audio/sfx/sfx_03_shutter_flash.wav", "at_sec": 51.95, "volume": 0.48 },
+    { "path": "04_audio/sfx/sfx_06_trailer_riser.wav", "at_sec": 56.20, "volume": 0.62 },
+    { "path": "04_audio/sfx/sfx_07_finale_braam.wav", "at_sec": 71.55, "volume": 0.68 }
+  ],
+  "endcard": {
+    "path": "05_edit/prea_hollywood_endcard.png",
+    "fade_in_sec": 75.5,
+    "fade_dur_sec": 0.7
+  },
+  "captions_srt": "05_edit/captions.srt"
+}

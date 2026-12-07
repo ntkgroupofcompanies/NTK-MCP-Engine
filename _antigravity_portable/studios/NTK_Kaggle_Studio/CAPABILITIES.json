@@ -1,0 +1,134 @@
+{
+  "studio_name": "NTK_Kaggle_Master_Studio",
+  "version": "1.0.0",
+  "platform": "kaggle_t4_x2",
+  "target_hardware": "NVIDIA Tesla T4 (15-16 GB VRAM, CUDA CC 7.5 FP16/INT8)",
+  "portability": {
+    "zero_reload_cache_inputs": [
+      "futureeternalai/ntk-kaggle-cache-01-envs-acestep",
+      "futureeternalai/ntk-kaggle-cache-02-heartmula-lm",
+      "futureeternalai/ntk-kaggle-cache-03-codec-sfx-cutout",
+      "futureeternalai/ntk-kaggle-cache-04-speech-stt"
+    ],
+    "standalone_fallback": true,
+    "notes": "Auto-mounts attached /kaggle/input caches in ~30-60s with zero downloads; falls back to Hugging Face / PyPI automatically if run standalone on another Kaggle account."
+  },
+  "ai_routing_rule": "Check requested task against kaggle_supported BEFORE running GPU code. If any requested capability is in colab_only_unsupported (video, movie, talking avatar, Higgs TTS 3, Fish Drama-3, YuE2-3B, MiniMax-Music3, Z-Image/Qwen-Image, SeedVR2), STOP immediately and inform NTK that Kaggle cannot execute it and to run that task on Colab Pro (NTK_AI_Studios). When producing a Kaggle radio drama or podcast, always export drama_handoff.json + per-speaker audio stems for seamless Colab video conversion.",
+  "kaggle_supported": {
+    "music_generation": {
+      "status": "supported",
+      "models": {
+        "ace_step_1_5": {
+          "repo": "ACE-Step/Ace-Step1.5",
+          "license": "MIT (Commercial OK)",
+          "t4_notes": "FP16 + eager + --backend pt + --offload_to_cpu (~8.3 GB peak VRAM)"
+        },
+        "heartmula_3b": {
+          "repo": "HeartMuLa/HeartMuLa-oss-3B-happy-new-year",
+          "license": "Apache-2.0 / Check upstream HeartMuLa terms",
+          "t4_notes": "FP16 + lazy_load=True + HeartCodec-oss-20260123 FP32 decode"
+        }
+      }
+    },
+    "sfx_and_foley": {
+      "status": "supported",
+      "models": {
+        "mmaudio_large_44k_v2": {
+          "repo": "hkchengrex/MMAudio",
+          "license": "CC-BY-NC-4.0 (Non-commercial; swap royalty-free cues for commercial clients)",
+          "t4_notes": "Text-to-SFX & scene ambience in FP16 (~6-8 GB VRAM, 44.1 kHz)"
+        }
+      }
+    },
+    "voice_tts_and_podcast": {
+      "status": "supported",
+      "models": {
+        "voxcpm2": {
+          "repo": "openbmb/VoxCPM2",
+          "license": "Apache-2.0 (Commercial OK)",
+          "t4_notes": "48 kHz HD Voice Cloning & Voice Design"
+        },
+        "qwen3_tts_1_7b": {
+          "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+          "license": "Apache-2.0 (Commercial OK)",
+          "t4_notes": "FP16 Voice Cloning on T4 (~4.2 GB VRAM)"
+        },
+        "omnivoice": {
+          "repo": "k2-fsa/OmniVoice",
+          "license": "Apache-2.0",
+          "t4_notes": "Ultra-fast Voice Cloning (~3s/clip, ~2.8 GB VRAM, FP16)"
+        }
+      }
+    },
+    "radio_drama": {
+      "status": "supported",
+      "pipeline": "Multi-voice TTS (VoxCPM2/Qwen3-TTS/OmniVoice) + MMAudio FP16 scene ambience & point SFX + ACE-Step/HeartMuLa music bed + FFmpeg -14 LUFS mixer + NaijaVox-2 SRT + drama_handoff.json stems"
+    },
+    "speech_to_text": {
+      "status": "supported",
+      "models": {
+        "naijavox_2_0": {
+          "repo": "Axiveri/NaijaVox-2.0",
+          "license": "Apache-2.0 (Commercial OK)",
+          "t4_notes": "Nigerian Pidgin, Nigerian English, Yoruba (diacritics), Hausa, Igbo FP16 (~2.9 GB)"
+        },
+        "faster_whisper_small": {
+          "repo": "Systran/faster-whisper-small",
+          "license": "MIT",
+          "t4_notes": "Fast English & reference clip auto-transcription"
+        }
+      }
+    },
+    "image_cutout": {
+      "status": "supported",
+      "models": {
+        "birefnet_hr": {
+          "repo": "ZhengPeng7/BiRefNet_HR",
+          "license": "MIT (Commercial OK)",
+          "t4_notes": "2048x2048 fine detail RGBA cutouts FP16"
+        },
+        "birefnet_base": {
+          "repo": "ZhengPeng7/BiRefNet",
+          "license": "MIT (Commercial OK)",
+          "t4_notes": "1024x1024 fast batch cutouts FP16"
+        }
+      }
+    },
+    "audio_mastering": {
+      "status": "supported",
+      "engine": "ffmpeg (-14 LUFS speech loudnorm, sidechaincompress ducking, timed SFX adelay, SRT captions)"
+    }
+  },
+  "colab_only_unsupported": {
+    "video_generation": {
+      "aliases": ["movie", "video", "cinema", "t2v", "i2v", "ref2va", "commercial_video", "music_video"],
+      "colab_studios": ["01_VIDEO_PRIMARY_LTX25_Studio", "02_VIDEO_SECONDARY_MiniMax_H3_Studio", "00_MASTER_PIPELINE_Director_Studio"],
+      "reason": "Requires 24-80 GB L4/A100 VRAM & BF16 kernels (T4 15 GB fails or is too slow)."
+    },
+    "talking_avatar": {
+      "aliases": ["avatar", "talking_head", "lip_sync", "longcat"],
+      "colab_studios": ["12_AVATAR_LongCat16_Studio"],
+      "reason": "LongCat-Video-Avatar-1.6 (~26.6 GB BF16) requires Colab L4/A100. Export Kaggle drama_handoff.json + voice stems and pass them to Colab."
+    },
+    "image_generation": {
+      "aliases": ["t2i", "image_edit", "character_consistency", "z_image", "qwen_image"],
+      "colab_studios": ["10_IMAGE_Qwen21_ZImage_Studio"],
+      "reason": "Z-Image-Turbo and Qwen-Image-2.1-Turbo live in Colab Studio #10."
+    },
+    "heavy_tts": {
+      "aliases": ["higgs", "higgs_tts3", "fish_drama3"],
+      "colab_studios": ["03_TTS_PRIMARY_Higgs_TTS3_Studio", "05_TTS_STORYTELLING_Fish_Drama3_Studio"],
+      "reason": "Higgs TTS 3 (4B) and Fish Drama-3 (35B MoE) are built for Colab L4/A100 (Kaggle uses VoxCPM2/Qwen3-TTS/OmniVoice)."
+    },
+    "heavy_music": {
+      "aliases": ["yue2", "minimax_music3"],
+      "colab_studios": ["11_MUSIC_YuE2_MiniMax3_Studio"],
+      "reason": "MiniMax-Music3 BF16 encoder (16.7 GB) exceeds T4 15 GB; YuE2-3B BF16 runs natively on Colab L4."
+    },
+    "dsr_upscaling": {
+      "aliases": ["upscale", "seedvr2", "rife"],
+      "colab_studios": ["15_UPSCALE_SeedVR2_RealESRGAN_RIFE_Studio"],
+      "reason": "SeedVR2-3B FP8 requires Ada/Ampere GPU (Colab L4/A100)."
+    }
+  }
+}
